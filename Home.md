@@ -7,13 +7,10 @@ Week 8 (2/11 - 2/23)
 
 
 Data Mesh Resources:
-“Inside a Data Contract”
-https://www.youtube.com/watch?v=ye4geXMuJKs
-“Agile in Data”
-https://www.youtube.com/watch?v=XnstATam0jM
+“Inside a Data Contract”: https://www.youtube.com/watch?v=ye4geXMuJKs
+“Agile in Data”: https://www.youtube.com/watch?v=XnstATam0jM
 
-Data Contract Articles
-https://www.datamesh-architecture.com/#data-contract
+Data Contract Articles: https://www.datamesh-architecture.com/#data-contract
 
 Data Contract Implementation Examples:
 https://blog.det.life/data-contracts-a-guide-to-implementation-86cf9b032065
@@ -23,7 +20,7 @@ https://docs.soda.io/soda/data-contracts.html
 System Architecture:
 https://blog.jgriffiths.org/systems-architecture-conceptual-logical-and-physical/
 
-what does a CATs data contract do?
+What does a CATs data contract do?
 
 Data Contract is a Service agreement between producer and consumer with attribute dependencies for downstream Data Product evolution with dedicated lineage. A data contracts can provide tools for collaboration on data requirements as product promises within a shared context that inform policies for contract mutation along side Data Product versioning.
 
