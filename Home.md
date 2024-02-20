@@ -7,18 +7,17 @@ Week 8 (2/11 - 2/23)
 
 
 Data Mesh Resources:
-“Inside a Data Contract”: https://www.youtube.com/watch?v=ye4geXMuJKs
-“Agile in Data”: https://www.youtube.com/watch?v=XnstATam0jM
-
-Data Contract Articles: https://www.datamesh-architecture.com/#data-contract
+* “Inside a Data Contract”: https://www.youtube.com/watch?v=ye4geXMuJKs
+* “Agile in Data”: https://www.youtube.com/watch?v=XnstATam0jM
+* Data Contract Articles: https://www.datamesh-architecture.com/#data-contract
 
 Data Contract Implementation Examples:
-https://blog.det.life/data-contracts-a-guide-to-implementation-86cf9b032065
-https://levelup.gitconnected.com/create-a-web-scraping-pipeline-with-python-using-data-contracts-281a30440442
-https://docs.soda.io/soda/data-contracts.html
+* https://blog.det.life/data-contracts-a-guide-to-implementation-86cf9b032065
+* https://levelup.gitconnected.com/create-a-web-scraping-pipeline-with-python-using-data-contracts-281a30440442
+* https://docs.soda.io/soda/data-contracts.html
 
 System Architecture:
-https://blog.jgriffiths.org/systems-architecture-conceptual-logical-and-physical/
+* https://blog.jgriffiths.org/systems-architecture-conceptual-logical-and-physical/
 
 What does a CATs data contract do?
 
