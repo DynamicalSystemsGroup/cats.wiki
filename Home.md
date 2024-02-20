@@ -1,10 +1,8 @@
-Week 8 (2/11 - 2/23)
-
-2/11: Drafted CATs capabilities in GitHub Project and reviewed Activity Artifact Policy
-2/12: Reviewed implementation examples of Data Contracts
-2/13 - 2/14: Revisited Data Mesh Roundtable Discussions about Data Contracts and “Agile” Data Products
-2/15: Research System Architecture layers and wrote notes as Data Contract Article for CATs
-
+Week 8 (2/11 - 2/23):
+* 2/11: Drafted CATs capabilities in GitHub Project and reviewed Activity Artifact Policy
+* 2/12: Reviewed implementation examples of Data Contracts
+* 2/13 - 2/14: Revisited Data Mesh Roundtable Discussions about Data Contracts and “Agile” Data Products
+* 2/15: Research System Architecture layers and wrote notes as Data Contract Article for CATs
 
 Data Mesh Resources:
 * “Inside a Data Contract”: https://www.youtube.com/watch?v=ye4geXMuJKs
