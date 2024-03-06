@@ -40,8 +40,6 @@ CATs Data as a Product will consist of Data Contracts with provenance as executa
 Data Assets are processed, sold / exchanged / published on CAT’s Data Mesh via CAT Nodes (Factory Clients) subsumed by downstream CATs’ Data Products.
 
 Data Assets consist of the following:
-
-    • Data domains - A predefined or user-defined Model repository object that represents the functional meaning of a column based on the column data or column name such as account identification.
-
-    • Data objects - Sources used to extract metadata for analysis.
+• Data domains - A predefined or user-defined Model repository object that represents the functional meaning of a column based on the column data or column name such as account identification.
+• Data objects - Sources used to extract metadata for analysis.
 
