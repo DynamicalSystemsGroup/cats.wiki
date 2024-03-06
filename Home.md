@@ -26,3 +26,18 @@ A Data Contract’s Product Promises are what the data product owners expect fro
 Governance policies are discussed between data producers and consumers to agree upon data producer requirements. These discussions should culminate into an amenable data structure / dataset. Structured data is conducive for pre-exsisting policies and less discussion. Less structured data will need more discussion and policy feedback loops. We need a Minimal Viable Data Contract that includes what is necessary for an organization to govern with the means of supporting policy feedback loops in a way that guides discussion in a way that balances the prioritization of outcomes and methodologies.
 
 Interdependent data domains have sub-domains with identifiers for generating Data Products. CAT Nodes will generate and execute Virtual Data Products composed as Data Contracts that enforce Data Provenance using Bills of Materials (BOMs). BOMs are CATs' Content-Addressed Data Provenance record for verifiable data processing and transport on a Mesh network of CAT Nodes. Data Contracts will contain a BOMs lineages and act as block headers for Content-Addressed Transformers (CATs) instances. Data Products are mutated during policy feedback loops informed collaborators communicating their understanding of knowledge domains. Collaborators will identify knowledge sub-domains with reference ids (RIDs) and will access sub-domains using Content-Addresses. Access is federated via knowledge domain hierarchies in abstractions that enable collaborators to participate in governance cycles by leveraging their understanding of knowledge.
+
+Week 9 (2/19 - 2/23):
+* 2/19 - 2/21: Contextualize value of BOM within the context of Data as a Product that contains Data Contracts
+* 2/22 - 2/23: Updated Readme informed by examples of Data Assets within the context of Machine-Readable Cataloging
+
+Resources:
+* https://www.loc.gov/marc/umb/um01to06.html
+
+CATs Data as a Product will consist of Data Contracts with provenance as executable BOMs lineages and act as block headers for Content-Addressed Transformers (CATs) instances that contain Data Assets. BOMs are CATs' Content-Addressed Data Provenance record for verifiable data processing and transport on a Mesh network of CAT Nodes that can contain Data Assets. A data asset may be a system or application output” (dataset) that holds value for an organization or individual that is accessible. Data Assets’ value can derive from the data's potential for generating insights, informing decision-making, contributing to product development, enhancing operational efficiency, or creating economic benefits through its sale or exchange. 
+
+Data Assets are processed, sold / exchanged / published on CAT’s Data Mesh via CAT Nodes (Factory Clients) subsumed by downstream CATs’ Data Products.
+Data Assets consist of the following:
+    • Data domains - A predefined or user-defined Model repository object that represents the functional meaning of a column based on the column data or column name such as account identification.
+    • Data objects - Sources used to extract metadata for analysis.
+
