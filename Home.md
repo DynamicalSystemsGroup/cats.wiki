@@ -43,3 +43,22 @@ CATs' Content-Addressed Data Assets are processed, sold / exchanged / published 
 * **Data Domains** - "A predefined or user-defined Model repository object that represents the functional meaning of an" attribute "based on column data or column name such as" account identification.
 * **Data Objects** - Content-Addresses of data sources used to extract metadata for analysis.
 
+Week 10 (2/26 - 3/1):
+
+2/26: Researched Digital Asset Management related Data Contracts and Data Mesh Registry & considered a Rule Asset being used for Network Policies in addition to Attribute Quality 
+2/27: Considered Data & Rule Assets for Data Mesh Registry Artifact Schema
+* https://towardsdatascience.com/the-data-mesh-registry-a-window-into-your-data-mesh-20dece35e05a 
+* https://docs.informatica.com/data-engineering/data-engineering-quality/10-2-1/business-glossary-guide/glossary-content-management/business-term-links/data-asset.html
+* https://docs.informatica.com/data-engineering/data-engineering-quality/10-2-1/business-glossary-guide/glossary-content-management/business-term-links/rule-asset.html
+
+2/28: Verify CATs Executing FaaS on PaaS
+* https://www.ibm.com/topics/faas
+* https://www.ibm.com/topics/iaas-paas-saas
+
+2/29: Review Domain-Oriented Ownership with respect to Conway's law
+* https://www.starburst.io/blog/data-mesh-book-bulletin-principle-of-domain-ownership/
+* https://developer.confluent.io/courses/data-mesh/data-ownership/
+* https://en.wikipedia.org/wiki/Conway%27s_law
+
+3/1: Review Data Column Lineage value to in establishing Domain-Oriented Ownership in CATs Invoice in a way that makes BOM’s searchable and discoverable
+
