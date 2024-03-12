@@ -3,7 +3,7 @@ Week 3 (1/8 - 1/12):
 * https://en.wikipedia.org/wiki/Data_sovereignty
 * https://www.ibm.com/blog/living-in-a-data-sovereign-world/
 * https://atlan.com/data-sovereignty-requirements/
-* Research CLI wrapper alternative to CDKTF: 
+* Research CLI wrapper alternative to CDKTF 
 * Review Database Sharding within the context of Data Products’ data: https://aws.amazon.com/what-is/database-sharding/
 * Review Value of data
 * Verify CATs’ Project Update: Factory & Executor components; Invoice, Order, Function, Executor, & BOM Block Designs, Structure’s Ray Cluster Deployment  on Kubernetese, BOM Initialization, CAT Node & Node Design
