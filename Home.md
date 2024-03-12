@@ -1,3 +1,52 @@
+Week 3 (1/8 - 1/12): 
+* Review Designs within the context of Data Sovereignty;
+* https://en.wikipedia.org/wiki/Data_sovereignty
+* https://www.ibm.com/blog/living-in-a-data-sovereign-world/
+* https://atlan.com/data-sovereignty-requirements/
+* Research CLI wrapper alternative to CDKTF: 
+* Review Database Sharding within the context of Data Products’ data: https://aws.amazon.com/what-is/database-sharding/
+* Review Value of data
+* Verify CATs’ Project Update: Factory & Executor components; Invoice, Order, Function, Executor, & BOM Block Designs, Structure’s Ray Cluster Deployment  on Kubernetese, BOM Initialization, CAT Node & Node Design
+
+Week 4 (1/15 - 1/19):
+* Research Dynamic Terraform Providers for Plant Deployments
+* Verify CATs’ Project Update: Structure Block Design, Data Service Collaboration Diagram, Ray Integration
+* Watched Computational Governance Panel
+* Review Ray documentation for InfraFunction Hooks
+* Research Open Contracting Data Standard with respect to Data Product Teams: https://standard.open-contracting.org/latest/en/
+
+Week 5 (1/22 - 1/26)
+1/22: 
+* Updated CATs integration tests and demo
+* Resolved dependency bug
+* Verify CATs’ Project Update: Process Component, Sub-Process Logging, Executor & Function Components
+1/23: 
+* Updated Documentation and Demo
+* Added License and Packaging for CATs
+* Verify CATs’ Project Update: s3 & CoD Integration
+1/24: 
+* Updated Documentation & Refactor
+* CATs Data Verification
+* Verify CATs’ Project Update: Updating Order Structure, Node, Service & Structure Components
+1/25 - 1/26: 
+* Updated Documentation & Refactor
+* Update Factory
+* Reviewed Novo Nordisk Data Mesh Platform discussion
+* Verify CATs’ Project Update: CATs s3 cache, BOM ERD
+
+Week 6 (1/29 - 2/2): 
+* Included Ubuntu 20.04 Installation Update
+* Refactored CATs
+* Researched CAT cache access management
+* Research Economic Adapters for CATs
+* Research multilevel linked-list for CATs’ subgraph
+
+Week 7 (1/5 – 1/9): 
+* Research bidirectional mapping supports multilevel linked-list for CATs’ subgraph
+* Consider Transducers for CAT MIMO
+* Updated PR Template
+* Review Model-Driven Engineering: https://en.wikipedia.org/wiki/Model-driven_engineering
+
 Week 8 (2/12 - 2/16):
 * 2/12: Drafted CATs capabilities in GitHub Project and reviewed Activity Artifact Policy
 * 2/13: Reviewed implementation examples of Data Contracts
