@@ -16,23 +16,23 @@
 * Research Open Contracting Data Standard with respect to Data Product Teams: https://standard.open-contracting.org/latest/en/
 
 ### Week 5 (1/22 - 1/26)
-1/22: 
-* Updated CATs integration tests and demo
-* Resolved dependency bug
-* Verify CATs’ Project Update: Process Component, Sub-Process Logging, Executor & Function Components
-1/23: 
-* Updated Documentation and Demo
-* Added License and Packaging for CATs
-* Verify CATs’ Project Update: s3 & CoD Integration
-1/24: 
-* Updated Documentation & Refactor
-* CATs Data Verification
-* Verify CATs’ Project Update: Updating Order Structure, Node, Service & Structure Components
-1/25 - 1/26: 
-* Updated Documentation & Refactor
-* Update Factory
-* Reviewed Novo Nordisk Data Mesh Platform discussion
-* Verify CATs’ Project Update: CATs s3 cache, BOM ERD
+* 1/22: 
+  * Updated CATs integration tests and demo
+  * Resolved dependency bug
+  * Verify CATs’ Project Update: Process Component, Sub-Process Logging, Executor & Function Components
+* 1/23: 
+  * Updated Documentation and Demo
+  * Added License and Packaging for CATs
+  * Verify CATs’ Project Update: s3 & CoD Integration
+* 1/24: 
+  * Updated Documentation & Refactor
+  * CATs Data Verification
+  * Verify CATs’ Project Update: Updating Order Structure, Node, Service & Structure Components
+* 1/25 - 1/26: 
+  * Updated Documentation & Refactor
+  * Update Factory
+  * Reviewed Novo Nordisk Data Mesh Platform discussion
+  * Verify CATs’ Project Update: CATs s3 cache, BOM ERD
 
 ### Week 6 (1/29 - 2/2): 
 * Included Ubuntu 20.04 Installation Update
