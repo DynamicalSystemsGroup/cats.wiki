@@ -1,4 +1,4 @@
-Week 3 (1/8 - 1/12): 
+### Week 3 (1/8 - 1/12): 
 * Review Designs within the context of Data Sovereignty;
 * https://en.wikipedia.org/wiki/Data_sovereignty
 * https://www.ibm.com/blog/living-in-a-data-sovereign-world/
@@ -8,14 +8,14 @@ Week 3 (1/8 - 1/12):
 * Review Value of data
 * Verify CATs’ Project Update: Factory & Executor components; Invoice, Order, Function, Executor, & BOM Block Designs, Structure’s Ray Cluster Deployment  on Kubernetese, BOM Initialization, CAT Node & Node Design
 
-Week 4 (1/15 - 1/19):
+### Week 4 (1/15 - 1/19):
 * Research Dynamic Terraform Providers for Plant Deployments
 * Verify CATs’ Project Update: Structure Block Design, Data Service Collaboration Diagram, Ray Integration
 * Watched Computational Governance Panel
 * Review Ray documentation for InfraFunction Hooks
 * Research Open Contracting Data Standard with respect to Data Product Teams: https://standard.open-contracting.org/latest/en/
 
-Week 5 (1/22 - 1/26)
+### Week 5 (1/22 - 1/26)
 1/22: 
 * Updated CATs integration tests and demo
 * Resolved dependency bug
@@ -34,20 +34,20 @@ Week 5 (1/22 - 1/26)
 * Reviewed Novo Nordisk Data Mesh Platform discussion
 * Verify CATs’ Project Update: CATs s3 cache, BOM ERD
 
-Week 6 (1/29 - 2/2): 
+### Week 6 (1/29 - 2/2): 
 * Included Ubuntu 20.04 Installation Update
 * Refactored CATs
 * Researched CAT cache access management
 * Research Economic Adapters for CATs
 * Research multilevel linked-list for CATs’ subgraph
 
-Week 7 (1/5 – 1/9): 
+### Week 7 (1/5 – 1/9): 
 * Research bidirectional mapping supports multilevel linked-list for CATs’ subgraph
 * Consider Transducers for CAT MIMO
 * Updated PR Template
 * Review Model-Driven Engineering: https://en.wikipedia.org/wiki/Model-driven_engineering
 
-Week 8 (2/12 - 2/16):
+### Week 8 (2/12 - 2/16):
 * 2/12: Drafted CATs capabilities in GitHub Project and reviewed Activity Artifact Policy
 * 2/13: Reviewed implementation examples of Data Contracts
 * 2/14 - 2/15: 
@@ -78,7 +78,7 @@ Governance policies are discussed between data producers and consumers to agree 
 
 Interdependent data domains have sub-domains with identifiers for generating Data Products. CAT Nodes will generate and execute Virtual Data Products composed as Data Contracts that enforce Data Provenance using Bills of Materials (BOMs). BOMs are CATs' Content-Addressed Data Provenance record for verifiable data processing and transport on a Mesh network of CAT Nodes. Data Contracts will contain a BOMs lineages and act as block headers for Content-Addressed Transformers (CATs) instances. Data Products are mutated during policy feedback loops informed collaborators communicating their understanding of knowledge domains. Collaborators will identify knowledge sub-domains with references and will access sub-domains using Content-Addresses. Access is federated via knowledge domain hierarchies in abstractions that enable collaborators to participate in governance cycles by leveraging their understanding of knowledge.
 
-Week 9 (2/19 - 2/23):
+### Week 9 (2/19 - 2/23):
 * 2/19 - 2/21: Contextualize value of BOM within the context of Data as a Product that contains Data Contracts
 * 2/22 - 2/23: Updated Readme informed by examples of Data Assets within the context of Machine-Readable Cataloging
 
@@ -94,7 +94,7 @@ CATs' Content-Addressed Data Assets are processed, sold / exchanged / published 
 * **Data Domains** - "A predefined or user-defined Model repository object that represents the functional meaning of an" attribute "based on column data or column name such as" account identification.
 * **Data Objects** - Content-Addresses of data sources used to extract metadata for analysis.
 
-Week 10 (2/26 - 3/1):
+### Week 10 (2/26 - 3/1):
 
 * 2/26: Researched Digital Asset Management related Data Contracts and Data Mesh Registry & considered a Rule Asset being used for Network Policies in addition to Attribute Quality 
 * 2/27: Considered Data & Rule Assets for Data Mesh Registry Artifact Schema
@@ -110,7 +110,7 @@ Week 10 (2/26 - 3/1):
   * https://en.wikipedia.org/wiki/Conway%27s_law
 * 3/1: Review Data Column Lineage value to in establishing Domain-Oriented Ownership in CATs Invoice in a way that makes BOM’s searchable and discoverable
 
-Week 11 (3/4 - 3/8):
+### Week 11 (3/4 - 3/8):
 * 3/4: Contextualize “Data as an asset” with CATs Architecture
   * https://atlan.com/data-as-an-asset/
 * 3/5: Contextualize Data sovereignty with “Data as an asset” for CATs Data Mesh
@@ -132,7 +132,7 @@ Week 11 (3/4 - 3/8):
 
 The availability of high-quality and domain-specified Data Assets enables Data Products on inter-connected CAT Nodes on CATs Data Mesh to facilitate cross-functional asset utilization within Data Initiatives in a way that support Data Sovereignty. "Data sovereignty refers to a group or individual’s right to control and maintain their own data, which includes the collection, storage, and interpretation of data." [2.](https://www.nnlm.gov/guides/data-glossary/data-sovereignty#:~:text=Definition,storage%2C%20and%20interpretation%20of%20data.)
 
-CATs Registry Catalog can accelerate innovative Data Product creation and facilitate Data Sovereignty in Data Initiatives that discover and utilize “Data as an asset”. Data Products use and operate CAT Nodes to produce, register, and catalog “Data as an asset” as searchable and discoverable Data Assets by Data Products on CATs Data Mesh. CATs Data Assets enhances strategic, operational, and analysis informed decision-making by using BOMs as feedback loop mechanisms across domains in a way that suits specific collaborative contexts across organizations.
+CATs Registry Catalog ("CATlog Registry") can accelerate innovative Data Product creation and facilitate Data Sovereignty in Data Initiatives that discover and utilize “Data as an asset”. Data Products use and operate CAT Nodes to produce, register, and catalog “Data as an asset” as searchable and discoverable Data Assets by Data Products on CATs Data Mesh. CATs Data Assets enhances strategic, operational, and analysis informed decision-making by using BOMs as feedback loop mechanisms across domains in a way that suits specific collaborative contexts across organizations.
 
 Resources:
 * https://www.youtube.com/watch?v=uv52swYfStU&t=6s
