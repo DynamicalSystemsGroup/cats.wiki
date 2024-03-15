@@ -96,24 +96,35 @@ CATs' Content-Addressed Data Assets are processed, sold / exchanged / published 
 
 Week 10 (2/26 - 3/1):
 
-2/26: Researched Digital Asset Management related Data Contracts and Data Mesh Registry & considered a Rule Asset being used for Network Policies in addition to Attribute Quality 
-2/27: Considered Data & Rule Assets for Data Mesh Registry Artifact Schema
-* https://towardsdatascience.com/the-data-mesh-registry-a-window-into-your-data-mesh-20dece35e05a 
-* https://docs.informatica.com/data-engineering/data-engineering-quality/10-2-1/business-glossary-guide/glossary-content-management/business-term-links/data-asset.html
-* https://docs.informatica.com/data-engineering/data-engineering-quality/10-2-1/business-glossary-guide/glossary-content-management/business-term-links/rule-asset.html
-
-2/28: Verify CATs Executing FaaS on PaaS
-* https://www.ibm.com/topics/faas
-* https://www.ibm.com/topics/iaas-paas-saas
-
-2/29: Review Domain-Oriented Ownership with respect to Conway's law
-* https://www.starburst.io/blog/data-mesh-book-bulletin-principle-of-domain-ownership/
-* https://developer.confluent.io/courses/data-mesh/data-ownership/
-* https://en.wikipedia.org/wiki/Conway%27s_law
-
-3/1: Review Data Column Lineage value to in establishing Domain-Oriented Ownership in CATs Invoice in a way that makes BOM’s searchable and discoverable
+* 2/26: Researched Digital Asset Management related Data Contracts and Data Mesh Registry & considered a Rule Asset being used for Network Policies in addition to Attribute Quality 
+* 2/27: Considered Data & Rule Assets for Data Mesh Registry Artifact Schema
+  * https://towardsdatascience.com/the-data-mesh-registry-a-window-into-your-data-mesh-20dece35e05a 
+  * https://docs.informatica.com/data-engineering/data-engineering-quality/10-2-1/business-glossary-guide/glossary-content-management/business-term-links/data-asset.html
+  * https://docs.informatica.com/data-engineering/data-engineering-quality/10-2-1/business-glossary-guide/glossary-content-management/business-term-links/rule-asset.html
+* 2/28: Verify CATs Executing FaaS on PaaS
+  * https://www.ibm.com/topics/faas
+  * https://www.ibm.com/topics/iaas-paas-saas
+* 2/29: Review Domain-Oriented Ownership with respect to Conway's law
+  * https://www.starburst.io/blog/data-mesh-book-bulletin-principle-of-domain-ownership/
+  * https://developer.confluent.io/courses/data-mesh/data-ownership/
+  * https://en.wikipedia.org/wiki/Conway%27s_law
+* 3/1: Review Data Column Lineage value to in establishing Domain-Oriented Ownership in CATs Invoice in a way that makes BOM’s searchable and discoverable
 
 Week 11 (3/4 - 3/8):
+* 3/4: Contextualize “Data as an asset” with CATs Architecture
+  * https://atlan.com/data-as-an-asset/
+* 3/5: Contextualize Data sovereignty with “Data as an asset” for CATs Data Mesh
+  * https://www.nnlm.gov/guides/data-glossary/data-sovereignty#:~:text=Definition,storage%2C%20and%20interpretation%20of%20data.
+* 3/6: Contextually map Data Contract initialization roles to cross-functional Operational Model for Data Products
+  * https://standard.open-contracting.org/latest/en/guidance/design/#build-your-team
+* 3/7: Contextually map "Fractional Ownership" of "Decentralized Data Objects" ("DDOs" / "Data Assets") to "Data as an asset" and Data Partioning / Sharding
+  * https://docs.oceanprotocol.com/developers/fractional-ownership 
+  * https://docs.oceanprotocol.com/developers/ddo-specification
+  * https://en.wikipedia.org/wiki/Partition_(database)
+  * https://en.wikipedia.org/wiki/Shard_(database_architecture)
+* 3/8: Contextualize Ocean Protocol & CATs Architecture with prosumption
+  * https://docs.oceanprotocol.com/developers/architecture 
+  * https://en.wikipedia.org/wiki/Prosumer
 
 “Data as an asset” enables the consumption, production, [prosumption](https://en.wikipedia.org/wiki/Prosumer) of Data Assets on CATs Data Mesh
 
@@ -124,9 +135,6 @@ The availability of high-quality and domain-specified Data Assets enables Data P
 CATs Cataloger & Registry can accelerate innovative Data Product creation and facilitate Data Sovereignty in Data Initiatives that discover and utilize “Data as an asset”. Data Products use and operate CAT Nodes to produce, register, and catalog “Data as an asset” as searchable and discoverable Data Assets by Data Products on CATs Data Mesh. CATs Data Assets enhances strategic, operational, and analysis informed decision-making by using BOMs as feedback loop mechanisms across domains in a way that suits specific collaborative contexts across organizations.
 
 Resources:
-* https://en.wikipedia.org/wiki/Prosumer
-* https://atlan.com/data-as-an-asset/
 * https://www.youtube.com/watch?v=uv52swYfStU&t=6s
 * https://www.youtube.com/watch?v=pbBGciy8ZbM
-* https://www.nnlm.gov/guides/data-glossary/data-sovereignty#:~:text=Definition,storage%2C%20and%20interpretation%20of%20data.
 
