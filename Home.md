@@ -165,7 +165,7 @@ Resources:
     * https://en.wikipedia.org/wiki/Commons-based_peer_production
   * Updated CATs architecture, readme, and interactive logs
 
-### Week 13(3/18 - 3/22):
+### Week 13 (3/18 - 3/22):
 
 * 3/18 - 3/20: Contextualize data contract creation team' role responsibilities into modern roles
 * 3/21 - 3/22: 
