@@ -1,8 +1,8 @@
 ### Week 3 (1/8 - 1/12): 
 * Review Designs within the context of Data Sovereignty;
-* https://en.wikipedia.org/wiki/Data_sovereignty
-* https://www.ibm.com/blog/living-in-a-data-sovereign-world/
-* https://atlan.com/data-sovereignty-requirements/
+  * https://en.wikipedia.org/wiki/Data_sovereignty
+  * https://www.ibm.com/blog/living-in-a-data-sovereign-world/
+  * https://atlan.com/data-sovereignty-requirements/
 * Research CLI wrapper alternative to CDKTF 
 * Review Database Sharding within the context of Data Products’ data: https://aws.amazon.com/what-is/database-sharding/
 * Review Value of data
