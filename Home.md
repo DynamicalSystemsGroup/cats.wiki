@@ -1,3 +1,6 @@
+### Week 2 (1/3 - 1/5):
+Update readme and refactor 
+
 ### Week 3 (1/8 - 1/12): 
 * Review Designs within the context of Data Sovereignty;
   * https://en.wikipedia.org/wiki/Data_sovereignty
