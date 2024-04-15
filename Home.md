@@ -222,3 +222,16 @@ Data Product(s) CATs are executed by Data Contract deployments with Data Provena
     * http://www2.cmp.uea.ac.uk/~jrwg/Sisal/01.Introduction.html
 * Review updated CoD Architecture
   * https://docs.bacalhau.org/getting-started/architecture/
+
+### Week 16 (4/8 - 4/12):
+* Research how Analysts supports domain-oriented ownership in consideration of data procurement
+  * https://www.starburst.io/blog/data-mesh-and-starburst-domain-oriented-ownership-architecture/
+* Research "telemetry data pipelines" from starburst.io to contextualize a “telemetry-catalog” in "data lakehouse" as a flatfile store
+  * https://www.starburst.io/blog/how-starbursts-data-engineering-team-builds-resilient-telemetry-data-pipelines/
+* Consider Data Engineering pain points to split and contextualize Data Engineering within CATs Action & Control Planes
+  * https://www.starburst.io/blog/future-data-engineering/
+  * https://www.starburst.io/blog/data-engineering-challenges/
+* Distinguash the difference between Data Lakes and Data Federation for the   implimentation of a data lake solution
+  * https://www.starburst.io/data-glossary/data-federation/
+* Research GPT to communicate a Federated Governance Model designed to be a GPT
+  * https://en.wikipedia.org/wiki/Generative_pre-trained_transformer
