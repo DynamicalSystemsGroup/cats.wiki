@@ -201,7 +201,7 @@ Data Product(s) CATs are executed by Data Contract deployments with Data Provena
     * https://en.wikipedia.org/wiki/Event-driven_programming
     * https://en.wikipedia.org/wiki/Dataflow_programming
 
-Week 15 (4/1 - 4/5):
+### Week 15 (4/1 - 4/5):
 * 4/1 - 4/3:
   * Research "Stewardship Fractalization" and System Architecture facilitating it and relate it to Data Stewardship
     * https://stewardship-fractalization.gitbook.io/project-planning
