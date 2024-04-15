@@ -175,3 +175,28 @@ Resources:
 Why should Data Contracts be included in CATs' BOMs for Data Product development on a Data Mesh?
 
 Data Product(s) CATs are executed by Data Contract deployments with Data Provenance by Ordering CATs that are Invoiced within Bills of Materials (BOMs). BOMs are CATs' Content-Addressed Data Provenance record for verifiable data processing and transport on CAT Mesh. Data Contracts will contain BOM lineages and act as headers for Content-Addressed Transformer instances (CATs). Their inclusion of BOMs are necessary for organizations to rapidly mutate Data Products alongside discussions that affect product outcomes and development methodologies. Data Products are mutated during stakeholder discussions about Data Contracts with respect to network policy / protocol. These discussions continuously inform multi-lateral Data Product agreements between stakeholders and collaborators that produce and consume data using BOMs as feedback loop mechanisms for (re)submitting CAT Orders. These discussions should also culminate into a CAT Order of amenable data structures / datasets for which processing is Invoiced within BOMs. Collaborators can participate in data provenance supported product development by Content-Addressing Data as an Asset.
+
+### Week 14 (3/25 - 3/29):
+
+* 3/25 - 3/27: 
+  * Review Bitol's Data Contract examples
+    * https://bitol.io/
+    * https://github.com/bitol-io/open-data-contract-standard
+    * https://github.com/bitol-io/open-data-contract-standard/blob/main/examples/README.md
+  * Review Data Contract Implementation Guide for CATs
+    * https://blog.det.life/data-contracts-a-guide-to-implementation-86cf9b032065
+  * Review Wayfair's differentiation of Data Mesh design lean personas: Data Producer, Data Consumers, and Data Engineer
+    * https://www.starburst.io/blog/persona-driven-data-mesh-design/
+  * Contextualize  IBMs Knowledge Catalog as a DataOps tool in consideration of KMS and CAT-aloging
+    * https://www.ibm.com/products/knowledge-catalog
+  * Review Statistical Process Control to contextualize the inclusion of https://www.soda.io/
+  * Research data product life cycle to contextualize Data Product Manager, Data Steward, and Data Engineer
+    * https://www.starburst.io/blog/data-product-lifecycle/
+* 3/28 - 3/29: 
+  * Contextualize a Federated Governance Model within Federated Computational Governance
+    * https://www.starburst.io/blog/data-mesh-book-bulletin-principle-of-federated-computational-governance/
+  * Research types of Data Valuation to avoid confirmation bias
+    * https://hyperight.com/how-to-monetise-your-data-to-fuel-growth-in-your-business-chat-with-bill-schmarzo/
+  * Contextualize Event-Driven programming for CAT Plant and Dataflow programming for CATs Process and InfrFunction
+    * https://en.wikipedia.org/wiki/Event-driven_programming
+    * https://en.wikipedia.org/wiki/Dataflow_programming
