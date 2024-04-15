@@ -138,3 +138,33 @@ Resources:
 * https://www.youtube.com/watch?v=uv52swYfStU&t=6s
 * https://www.youtube.com/watch?v=pbBGciy8ZbM
 
+### Week 12 (3/11 - 3/15):
+
+3/11
+Review ocean Data NFTs and Datatokens. Review Viable system model in …, and relate Hexagonal architecture to Data Contract SLAs
+* https://docs.oceanprotocol.com/developers/contracts/datanft-and-datatoken
+* https://en.wikipedia.org/wiki/Non-fungible_token#:~:text=A%20non%2Dfungible%20token%20(NFT,to%20be%20sold%20and%20traded.
+* https://en.wikipedia.org/wiki/Viable_system_model
+* https://en.wikipedia.org/wiki/Hexagonal_architecture_(software)
+* https://blog.thepete.net/blog/2020/09/25/service-templates-service-chassis/
+
+3/12
+Review Bidirectional Mapping libraries for Data Mesh BOM graph for cataloged representation
+* example: https://github.com/jab/bidict
+Review Custom Terraform Provider software that enables providers to be written in any language for CATs Plant
+* https://github.com/birchb1024/terraform-provider-universe
+* https://github.com/beelit94/python-terraform
+Review Model-Based System Engineering relate it to knowledge organization infrastructure
+* https://medium.com/block-science/what-is-blockscience-6e3c9ac21637
+* https://medium.com/block-science/knowledge-networks-and-the-politics-of-protocols-af81ad0fa2d4
+
+3/13 - 3/15
+Review 4 kinds of data moats within the context of data’s strategic value as a “data asset”
+* https://towardsdatascience.com/the-4-kinds-of-data-moats-that-your-company-can-build-c68f691b435c
+Review Model-driven architecture approaches for CATs Architectural Quantum
+* https://en.wikipedia.org/wiki/Model-driven_architecture
+Review ocean.py for integration into CATs’ ingress and egress
+* https://github.com/oceanprotocol/ocean.py/blob/main/READMEs/custody-light-flow.md
+Review “Commons-based peer production” for CAT Node
+* https://en.wikipedia.org/wiki/Commons-based_peer_production
+Updated CATs architecture, readme, and interactive logs
