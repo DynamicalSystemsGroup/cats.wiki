@@ -167,10 +167,10 @@ Resources:
 
 ### Week 13(3/18 - 3/22):
 
-3/18 - 3/20: Contextualize data contract creation team' role responsibilities into modern roles
-3/21 - 3/22: 
-* Contextualize modern data contract creation team' role responsibilities into CATs Control and Action planes for an operational model for the placement of Data Stewardship responsibilities
-* Communicate the value of Data Contract inclusion in BOM bellow.
+* 3/18 - 3/20: Contextualize data contract creation team' role responsibilities into modern roles
+* 3/21 - 3/22: 
+  * Contextualize modern data contract creation team' role responsibilities into CATs Control and Action planes for an operational model for the placement of Data Stewardship responsibilities
+  * Communicate the value of Data Contract inclusion in BOM bellow.
 
 Why should Data Contracts be included in CATs' BOMs for Data Product development on a Data Mesh?
 
