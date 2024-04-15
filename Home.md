@@ -140,10 +140,9 @@ Resources:
 
 ### Week 12 (3/11 - 3/15):
 
-* 3/11: Review ocean Data NFTs and Datatokens. Review Viable system model in …, and relate Hexagonal architecture to Data Contract SLAs
+* 3/11: Review ocean Data NFTs and Datatokens and relate Hexagonal architecture to Data Contract SLAs
   * https://docs.oceanprotocol.com/developers/contracts/datanft-and-datatoken
   * https://en.wikipedia.org/wiki/Non-fungible_token#:~:text=A%20non%2Dfungible%20token%20(NFT,to%20be%20sold%20and%20traded.
-  * https://en.wikipedia.org/wiki/Viable_system_model
   * https://en.wikipedia.org/wiki/Hexagonal_architecture_(software)
   * https://blog.thepete.net/blog/2020/09/25/service-templates-service-chassis/
 * 3/12
