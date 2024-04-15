@@ -231,7 +231,7 @@ Data Product(s) CATs are executed by Data Contract deployments with Data Provena
 * Consider Data Engineering pain points to split and contextualize Data Engineering within CATs Action & Control Planes
   * https://www.starburst.io/blog/future-data-engineering/
   * https://www.starburst.io/blog/data-engineering-challenges/
-* Distinguash the difference between Data Lakes and Data Federation for the   implimentation of a data lake solution
+* Distinguish the difference between Data Lakes and Data Federation for the implementation of a data lake solution
   * https://www.starburst.io/data-glossary/data-federation/
 * Research GPT to communicate a Federated Governance Model designed to be a GPT
   * https://en.wikipedia.org/wiki/Generative_pre-trained_transformer
