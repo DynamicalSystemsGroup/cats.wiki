@@ -200,3 +200,22 @@ Data Product(s) CATs are executed by Data Contract deployments with Data Provena
   * Contextualize Event-Driven programming for CAT Plant and Dataflow programming for CATs Process and InfrFunction
     * https://en.wikipedia.org/wiki/Event-driven_programming
     * https://en.wikipedia.org/wiki/Dataflow_programming
+
+Week 15 (4/1 - 4/5):
+* Review Viable System Model
+* Research "Stewardship Fractalization" and System Architecture facilitating it and relate it to Data Stewardship
+  * https://stewardship-fractalization.gitbook.io/project-planning
+  * https://stewardship-fractalization.gitbook.io/project-planning/system-architecture-design
+* Consider Dynamic Prompt engineering using Generative AI via an LLM for contextualization of CAT Actions that fulfill Data Contracts. These actions   are initially contextualized with CATs Architectural Quantum.
+  * https://en.wikipedia.org/wiki/Prompt_engineering
+  * https://stewardship-fractalization.gitbook.io/project-planning/generative-ai-chatgpt-claudeai
+  * https://en.wikipedia.org/wiki/Generative_artificial_intelligence
+  * https://en.wikipedia.org/wiki/Large_language_model
+* Distinguish between Quantitative and Qualitative
+  * https://designlab.com/blog/what-is-data-driven-design#types
+* Consider a Streaming Data Integration for Stewardship lineage views and metadata management
+  * Consider each CAT Factory Client a Stream Broker (https://www.scaler.com/topics/kafka-broker/)
+  * Consider a language like SISAL for stream dataflow composition
+    * http://www2.cmp.uea.ac.uk/~jrwg/Sisal/01.Introduction.html
+* Review updated CoD Architecture
+  * https://docs.bacalhau.org/getting-started/architecture/
