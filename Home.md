@@ -1,7 +1,7 @@
-### Week 2 (1/3 - 1/5):
+### Week 0 (1/2 - 1/5):
 Update readme and refactor 
 
-### Week 3 (1/8 - 1/12): 
+### Week 1 (1/8 - 1/12): 
 * Review Designs within the context of Data Sovereignty;
   * https://en.wikipedia.org/wiki/Data_sovereignty
   * https://www.ibm.com/blog/living-in-a-data-sovereign-world/
@@ -11,14 +11,14 @@ Update readme and refactor
 * Review Value of data
 * Verify CATs’ Project Update: Factory & Executor components; Invoice, Order, Function, Executor, & BOM Block Designs, Structure’s Ray Cluster Deployment  on Kubernetese, BOM Initialization, CAT Node & Node Design
 
-### Week 4 (1/15 - 1/19):
+### Week 2 (1/15 - 1/19):
 * Research Dynamic Terraform Providers for Plant Deployments
 * Verify CATs’ Project Update: Structure Block Design, Data Service Collaboration Diagram, Ray Integration
 * Watched Computational Governance Panel
 * Review Ray documentation for InfraFunction Hooks
 * Research Open Contracting Data Standard with respect to Data Product Teams: https://standard.open-contracting.org/latest/en/
 
-### Week 5 (1/22 - 1/26)
+### Week 3 (1/22 - 1/26)
 * 1/22: 
   * Updated CATs integration tests and demo
   * Resolved dependency bug
@@ -37,20 +37,20 @@ Update readme and refactor
   * Reviewed Novo Nordisk Data Mesh Platform discussion
   * Verify CATs’ Project Update: CATs s3 cache, BOM ERD
 
-### Week 6 (1/29 - 2/2): 
+### Week 7 (1/29 - 2/2): 
 * Included Ubuntu 20.04 Installation Update
 * Refactored CATs
 * Researched CAT cache access management
 * Research Economic Adapters for CATs
 * Research multilevel linked-list for CATs’ subgraph
 
-### Week 7 (1/5 – 1/9): 
+### Week 8 (1/5 – 1/9): 
 * Research bidirectional mapping supports multilevel linked-list for CATs’ subgraph
 * Consider Transducers for CAT MIMO
 * Updated PR Template
 * Review Model-Driven Engineering: https://en.wikipedia.org/wiki/Model-driven_engineering
 
-### Week 8 (2/12 - 2/16):
+### Week 9 (2/12 - 2/16):
 * 2/12: Drafted CATs capabilities in GitHub Project and reviewed Activity Artifact Policy
 * 2/13: Reviewed implementation examples of Data Contracts
 * 2/14 - 2/15: 
@@ -81,7 +81,7 @@ Governance policies are discussed between data producers and consumers to agree 
 
 Interdependent data domains have sub-domains with identifiers for generating Data Products. CAT Nodes will generate and execute Virtual Data Products composed as Data Contracts that enforce Data Provenance using Bills of Materials (BOMs). BOMs are CATs' Content-Addressed Data Provenance record for verifiable data processing and transport on a Mesh network of CAT Nodes. Data Contracts will contain a BOMs lineages and act as block headers for Content-Addressed Transformers (CATs) instances. Data Products are mutated during policy feedback loops informed collaborators communicating their understanding of knowledge domains. Collaborators will identify knowledge sub-domains with references and will access sub-domains using Content-Addresses. Access is federated via knowledge domain hierarchies in abstractions that enable collaborators to participate in governance cycles by leveraging their understanding of knowledge.
 
-### Week 9 (2/19 - 2/23):
+### Week 10 (2/19 - 2/23):
 * 2/19 - 2/21: Contextualize value of BOM within the context of Data as a Product that contains Data Contracts
 * 2/22 - 2/23: Updated Readme informed by examples of Data Assets within the context of Machine-Readable Cataloging
 
@@ -97,7 +97,7 @@ CATs' Content-Addressed Data Assets are processed, sold / exchanged / published 
 * **Data Domains** - "A predefined or user-defined Model repository object that represents the functional meaning of an" attribute "based on column data or column name such as" account identification.
 * **Data Objects** - Content-Addresses of data sources used to extract metadata for analysis.
 
-### Week 10 (2/26 - 3/1):
+### Week 11 (2/26 - 3/1):
 
 * 2/26: Researched Digital Asset Management related Data Contracts and Data Mesh Registry & considered a Rule Asset being used for Network Policies in addition to Attribute Quality 
 * 2/27: Considered Data & Rule Assets for Data Mesh Registry Artifact Schema
@@ -141,7 +141,7 @@ Resources:
 * https://www.youtube.com/watch?v=uv52swYfStU&t=6s
 * https://www.youtube.com/watch?v=pbBGciy8ZbM
 
-### Week 12 (3/11 - 3/15):
+### Week 13 (3/11 - 3/15):
 
 * 3/11: Review ocean Data NFTs and Datatokens and relate Hexagonal architecture to Data Contract SLAs
   * https://docs.oceanprotocol.com/developers/contracts/datanft-and-datatoken
@@ -168,7 +168,7 @@ Resources:
     * https://en.wikipedia.org/wiki/Commons-based_peer_production
   * Updated CATs architecture, readme, and interactive logs
 
-### Week 13 (3/18 - 3/22):
+### Week 14 (3/18 - 3/22):
 
 * 3/18 - 3/20: Contextualize data contract creation team' role responsibilities into modern roles
 * 3/21 - 3/22: 
@@ -179,7 +179,7 @@ Why should Data Contracts be included in CATs' BOMs for Data Product development
 
 Data Product(s) CATs are executed by Data Contract deployments with Data Provenance by Ordering CATs that are Invoiced within Bills of Materials (BOMs). BOMs are CATs' Content-Addressed Data Provenance record for verifiable data processing and transport on CAT Mesh. Data Contracts will contain BOM lineages and act as headers for Content-Addressed Transformer instances (CATs). Their inclusion of BOMs are necessary for organizations to rapidly mutate Data Products alongside discussions that affect product outcomes and development methodologies. Data Products are mutated during stakeholder discussions about Data Contracts with respect to network policy / protocol. These discussions continuously inform multi-lateral Data Product agreements between stakeholders and collaborators that produce and consume data using BOMs as feedback loop mechanisms for (re)submitting CAT Orders. These discussions should also culminate into a CAT Order of amenable data structures / datasets for which processing is Invoiced within BOMs. Collaborators can participate in data provenance supported product development by Content-Addressing Data as an Asset.
 
-### Week 14 (3/25 - 3/29):
+### Week 15 (3/25 - 3/29):
 
 * 3/25 - 3/27: 
   * Review Bitol's Data Contract examples
@@ -204,7 +204,7 @@ Data Product(s) CATs are executed by Data Contract deployments with Data Provena
     * https://en.wikipedia.org/wiki/Event-driven_programming
     * https://en.wikipedia.org/wiki/Dataflow_programming
 
-### Week 15 (4/1 - 4/5):
+### Week 16 (4/1 - 4/5):
 * 4/1 - 4/3:
   * Research "Stewardship Fractalization" and System Architecture facilitating it and relate it to Data Stewardship
     * https://stewardship-fractalization.gitbook.io/project-planning
@@ -226,7 +226,7 @@ Data Product(s) CATs are executed by Data Contract deployments with Data Provena
 * Review updated CoD Architecture
   * https://docs.bacalhau.org/getting-started/architecture/
 
-### Week 16 (4/8 - 4/12):
+### Week 17 (4/8 - 4/12):
 * Research how Analysts supports domain-oriented ownership in consideration of data procurement
   * https://www.starburst.io/blog/data-mesh-and-starburst-domain-oriented-ownership-architecture/
 * Research "telemetry data pipelines" from starburst.io to contextualize a “telemetry-catalog” in "data lakehouse" as a flatfile store
