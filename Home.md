@@ -238,3 +238,30 @@ Data Product(s) CATs are executed by Data Contract deployments with Data Provena
   * https://www.starburst.io/data-glossary/data-federation/
 * Research GPT to communicate a Federated Governance Model designed to be a GPT
   * https://en.wikipedia.org/wiki/Generative_pre-trained_transformer
+
+### Week 18 (4/15 - 4/19):
+4/15: 
+* Contextualize LLMs and Generative AI for Fractional Data Stewardship
+   * https://stewardship-fractalization.gitbook.io/project-planning/generative-ai-chatgpt-claudeai
+* Reduce scope of Data Product with Stewarship Fractionaliztion dApp steps
+   * https://stewardship-fractalization.gitbook.io/project-planning/build-stewardship-fractalization-dapp-on-blockchain
+* Note Dataflow Programming for CAT
+  * https://en.wikipedia.org/wiki/Dataflow_programming
+* Note Data Flow Architecture for project definition
+  * https://en.wikipedia.org/wiki/Dataflow_architecture
+* Note Statistical process control (SPC)
+  * https://en.wikipedia.org/wiki/Statistical_process_control
+4/16-18:
+* Apply Manufacturing Production to BOM design with respect to an Engineering & Manufacturing BOM types
+  * https://www.investopedia.com/terms/m/manufacturing-production.asp
+  * https://www.investopedia.com/terms/b/bill-of-materials.asp#toc-types-of-bills-of-materials
+* Contextualize CAT orders with a Transfer (Network) Function
+  * https://en.wikipedia.org/wiki/Transfer_function
+* Contextually lift Mesh partnership with Model-Based Institution Design (MBID) and relate to Model-Based System Engineering in preperation to include Comuter-Aided Governance in CATs3
+  * https://medium.com/block-science/model-based-institutional-design-3939b4f0137a
+* Research LangGraph for CAT Mesh reification
+  * https://www.langchain.com/
+  * https://github.com/langchain-ai/langgraph/tree/main
+  * https://arxiv.org/abs/2308.08155
+  * https://python.langchain.com/docs/langgraph/
+* Note different types of SBOMs for each CAT Arch Quantum SubComponents
