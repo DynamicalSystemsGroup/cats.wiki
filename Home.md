@@ -249,7 +249,7 @@ Data Product(s) CATs are executed by Data Contract deployments with Data Provena
     * https://en.wikipedia.org/wiki/Dataflow_programming
   * Note Data Flow Architecture for project definition
     * https://en.wikipedia.org/wiki/Dataflow_architecture
-  * Note Statistical process control (SPC)
+  * Note Statistical process control (SPC) (as user responsibility)
     * https://en.wikipedia.org/wiki/Statistical_process_control
 * 4/16-18:
   * Apply Manufacturing Production to BOM design with respect to an Engineering & Manufacturing BOM types
