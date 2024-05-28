@@ -274,9 +274,17 @@ Data Product(s) CATs are executed by Data Contract deployments with Data Provena
 ### Week 19 (4/22 - 4/26):
 
 4/22:
+* Consider Multi-Agent Conversation for row-wise business function
+  * https://arxiv.org/abs/2308.08155
 * Research integrating langgraph `tool_node` into CAR (Content-Addressable Router)
   * https://github.com/langchain-ai/langgraph/blob/de9c0786f54db47ae525e49ffb305fbd00462011/langgraph/prebuilt/tool_node.py#L49
 * Research integrating langgraph `tool_executor` into CATs' Executor
   * https://github.com/langchain-ai/langgraph/blob/de9c0786f54db47ae525e49ffb305fbd00462011/langgraph/prebuilt/tool_executor.py
 * Review LangChain Agents for Network Governance Reification graph state tracking
   * https://github.com/langchain-ai/langgraph/blob/main/examples/agent_executor/force-calling-a-tool-first.ipynb
+* Review "Knowledge Networks and the Politics of Protocols" within the context of Roles
+  * https://blog.block.science/knowledge-networks-and-the-politics-of-protocols/ 
+  * https://github.com/mzargham/RolePlayer/tree/main
+  * https://github.com/mzargham/RolePlayer/blob/main/roleplay_test1.ipynb
+* Review "Engineering for Legitimacy"
+  * https://blog.block.science/engineering-for-legitimacy/
