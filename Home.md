@@ -288,3 +288,14 @@ Data Product(s) CATs are executed by Data Contract deployments with Data Provena
   * https://github.com/mzargham/RolePlayer/blob/main/roleplay_test1.ipynb
 * Review "Engineering for Legitimacy"
   * https://blog.block.science/engineering-for-legitimacy/
+
+* Review Scaled and Leveled Stewardship
+  * https://stewardship-fractalization.gitbook.io/project-planning/generative-ai-chatgpt-claudeai
+* Review Project Roadmap for Stewardship Fractalization in consideration for CAT Team Dynamics
+  * https://stewardship-fractalization.gitbook.io/project-planning/project-roadmap
+* Review Fractional Stewardship MVP approach in consideration to publishing a Policy development in Steward profile to Agent Nodes in LangGraph. These Policies are front loaded as "algorithmic suggestions"
+  * https://stewardship-fractalization.gitbook.io/project-planning/mvps
+* Note Abstract User Stories as application references
+  * https://stewardship-fractalization.gitbook.io/project-planning/user-stories
+* Review "DAO Governance Model" for comparison to Federated Computational Governance Model
+  * https://stewardship-fractalization.gitbook.io/project-planning/tokens-and-smart-contract-designs
