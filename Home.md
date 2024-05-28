@@ -271,10 +271,11 @@ Data Product(s) CATs are executed by Data Contract deployments with Data Provena
     
 
 ### Week 19 (4/22 - 4/26):
-
-4/22:
 * Consider Multi-Agent Conversation for row-wise business function
   * https://arxiv.org/abs/2308.08155
+  * https://github.com/langchain-ai/langgraph/blob/main/examples/multi_agent/multi-agent-collaboration.ipynb
+  * Consider Pro-curation for on-boarding information onto CAT Mesh reflective of Prosumer
+    * https://www.merriam-webster.com/dictionary/procurator
 * Research integrating langgraph `tool_node` into CAR (Content-Addressable Router)
   * https://github.com/langchain-ai/langgraph/blob/de9c0786f54db47ae525e49ffb305fbd00462011/langgraph/prebuilt/tool_node.py#L49
 * Research integrating langgraph `tool_executor` into CATs' Executor
