@@ -290,9 +290,11 @@ Data Product(s) CATs are executed by Data Contract deployments with Data Provena
   * https://blog.block.science/engineering-for-legitimacy/
 
 ### Week 20 (4/29 - 5/4):
-4/29 - 4/30
+4/29 - 4/31
 * Review Scaled and Leveled Stewardship
   * https://stewardship-fractalization.gitbook.io/project-planning/generative-ai-chatgpt-claudeai
+* Review contextualization of reposibilities based on Prompt Engineering Questions & general responsibilities of "Fractional Stewards"
+  * https://stewardship-fractalization.gitbook.io/project-planning/user-stories
 * Review Project Roadmap for Stewardship Fractalization in consideration for CAT Team Dynamics
   * https://stewardship-fractalization.gitbook.io/project-planning/project-roadmap
 * Review Fractional Stewardship MVP approach in consideration to publishing a Policy development in Steward profile to Agent Nodes in LangGraph. These Policies are front loaded as "algorithmic suggestions"
@@ -301,3 +303,5 @@ Data Product(s) CATs are executed by Data Contract deployments with Data Provena
   * https://stewardship-fractalization.gitbook.io/project-planning/user-stories
 * Review "DAO Governance Model" for comparison to Federated Computational Governance Model
   * https://stewardship-fractalization.gitbook.io/project-planning/tokens-and-smart-contract-designs
+* Consider Marketing Steward using Prompt Engineering / partial input being a "Comparison Table/Matrix summarizing different Stewardship Organization/Solutions missions/purposes, designs and features"
+  * https://stewardship-fractalization.gitbook.io/project-planning/projects-product-market-fit-analysis
