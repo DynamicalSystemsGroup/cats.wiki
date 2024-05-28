@@ -257,7 +257,7 @@ Data Product(s) CATs are executed by Data Contract deployments with Data Provena
     * https://www.investopedia.com/terms/b/bill-of-materials.asp#toc-types-of-bills-of-materials
   * Contextualize CAT orders with a Transfer (Network) Function
     * https://en.wikipedia.org/wiki/Transfer_function
-  * Contextually lift Mesh partnership with Model-Based Institution Design (MBID) and relate to Model-Based System Engineering in preperation to include Comuter-Aided Governance in CATs3
+  * Contextually lift Mesh partnership with Model-Based Institution Design (MBID) and relate to Model-Based System Engineering in preperation to include Computer-Aided Governance in CATs3
     * https://medium.com/block-science/model-based-institutional-design-3939b4f0137a
   * Research LangGraph for CAT Mesh reification
     * https://www.langchain.com/
@@ -265,3 +265,18 @@ Data Product(s) CATs are executed by Data Contract deployments with Data Provena
     * https://arxiv.org/abs/2308.08155
     * https://python.langchain.com/docs/langgraph/
   * Note different types of SBOMs for each CAT Arch Quantum SubComponents
+    * https://github.com/openclarity/kubeclarity
+    * https://github.com/anchore/syft
+    * https://github.com/ksoclabs/kbom?tab=readme-ov-file
+    * https://github.com/kubernetes-sigs/bom
+    
+
+### Week 19 (4/22 - 4/26):
+
+4/22:
+* Research integrating langgraph `tool_node` into CAR (Content-Addressable Router)
+  * https://github.com/langchain-ai/langgraph/blob/de9c0786f54db47ae525e49ffb305fbd00462011/langgraph/prebuilt/tool_node.py#L49
+* Research integrating langgraph `tool_executor` into CATs' Executor
+  * https://github.com/langchain-ai/langgraph/blob/de9c0786f54db47ae525e49ffb305fbd00462011/langgraph/prebuilt/tool_executor.py
+* Review LangChain Agents for Network Governance Reification graph state tracking
+  * https://github.com/langchain-ai/langgraph/blob/main/examples/agent_executor/force-calling-a-tool-first.ipynb
