@@ -262,7 +262,6 @@ Data Product(s) CATs are executed by Data Contract deployments with Data Provena
   * Research LangGraph for CAT Mesh reification
     * https://www.langchain.com/
     * https://github.com/langchain-ai/langgraph/tree/main
-    * https://arxiv.org/abs/2308.08155
     * https://python.langchain.com/docs/langgraph/
   * Note different types of SBOMs for each CAT Arch Quantum SubComponents
     * https://github.com/openclarity/kubeclarity
