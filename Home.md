@@ -289,7 +289,7 @@ Data Product(s) CATs are executed by Data Contract deployments with Data Provena
 * Review "Engineering for Legitimacy"
   * https://blog.block.science/engineering-for-legitimacy/
 
-### Week 20 (4/27 - 4/31):
+### Week 20 (4/29 - 4/4):
 * Review Scaled and Leveled Stewardship
   * https://stewardship-fractalization.gitbook.io/project-planning/generative-ai-chatgpt-claudeai
 * Review Project Roadmap for Stewardship Fractalization in consideration for CAT Team Dynamics
