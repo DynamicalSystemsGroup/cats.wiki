@@ -315,3 +315,5 @@ Data Product(s) CATs are executed by Data Contract deployments with Data Provena
   * https://langchain-ai.github.io/langgraph/tutorials/rag/langgraph_adaptive_rag/
 * Reviewed KMS-identity for integration into CATs
   * https://github.com/BlockScience/kms-identity
+* Read "A Language for Studying Knowledge Networks: The Ethnography of LLMs"
+  * https://kelsienabben.substack.com/p/a-language-for-studying-knowledge?utm_source=post-email-title&publication_id=198759&post_id=144672529&utm_campaign=email-post-title&isFreemail=true&r=23p95&triedRedirect=true&utm_medium=email
