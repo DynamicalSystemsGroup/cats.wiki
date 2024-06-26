@@ -289,7 +289,7 @@ Data Product(s) CATs are executed by Data Contract deployments with Data Provena
 * Review "Engineering for Legitimacy"
   * https://blog.block.science/engineering-for-legitimacy/
 
-### Week 17 (4/29 - 5/4):
+### Week 17 (4/29 - 5/3):
 * Review Scaled and Leveled Stewardship
   * https://stewardship-fractalization.gitbook.io/project-planning/generative-ai-chatgpt-claudeai
 * Review contextualization of reposibilities based on Prompt Engineering Questions & general responsibilities of "Fractional Stewards"
@@ -304,3 +304,14 @@ Data Product(s) CATs are executed by Data Contract deployments with Data Provena
   * https://stewardship-fractalization.gitbook.io/project-planning/tokens-and-smart-contract-designs
 * Consider Marketing Steward using Prompt Engineering / partial input being a "Comparison Table/Matrix summarizing different Stewardship Organization/Solutions missions/purposes, designs and features"
   * https://stewardship-fractalization.gitbook.io/project-planning/projects-product-market-fit-analysis
+
+### Week 17 (5/6 - 5/10):
+* Removing s3 cache from CATs and replace with local storage solution
+
+### Week 18 (5/13 - 5/17):
+* Removed s3 cache from CATs and replaced with local storage solution
+* Research Retrieval Augmented Generation (RAG) and how CATs
+  * https://vercel.com/guides/retrieval-augmented-generation
+  * https://langchain-ai.github.io/langgraph/tutorials/rag/langgraph_adaptive_rag/
+* Reviewed KMS-identity for integration into CATs
+  * https://github.com/BlockScience/kms-identity
