@@ -349,3 +349,16 @@ Data Product(s) CATs are executed by Data Contract deployments with Data Provena
   * https://fission.codes/ecosystem/ipvm/
   * https://everywhere.computer/
   * https://docs.ipfs.tech/concepts/cod/#bacalhau
+
+### Week 21 (6/3 - 5/7):
+* Updated Bacalhau Node and refactor for CoD interoperability for CATs v3
+* Exposed ingress and egress to action plane via Process with a interoperable integration point for CATs v3
+
+### Week 22 (6/10 - 6/14):
+* Included data product disciplines to CATs Architectural Quantum for CATs v3
+* Implement InfraStructure Sub Component separately
+
+### Week 23 (6/17 - 6/21):
+* IPFS daemon initated by CAT Node
+* partially implement function for applying sbom
+* Refactor infrafunction composes Processor & Plant and Infrstructure
