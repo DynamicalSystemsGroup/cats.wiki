@@ -292,7 +292,7 @@ Data Product(s) CATs are executed by Data Contract deployments with Data Provena
 ### Week 17 (4/29 - 5/3):
 * Review Scaled and Leveled Stewardship
   * https://stewardship-fractalization.gitbook.io/project-planning/generative-ai-chatgpt-claudeai
-* Review contextualization of reposibilities based on Prompt Engineering Questions & general responsibilities of "Fractional Stewards"
+* Review contextualization of responsibilities based on Prompt Engineering Questions & general responsibilities of "Fractional Stewards"
   * https://stewardship-fractalization.gitbook.io/project-planning/user-stories
 * Review Project Roadmap for Stewardship Fractalization in consideration for CAT Team Dynamics
   * https://stewardship-fractalization.gitbook.io/project-planning/project-roadmap
@@ -305,7 +305,7 @@ Data Product(s) CATs are executed by Data Contract deployments with Data Provena
 * Consider Marketing Steward using Prompt Engineering / partial input being a "Comparison Table/Matrix summarizing different Stewardship Organization/Solutions missions/purposes, designs and features"
   * https://stewardship-fractalization.gitbook.io/project-planning/projects-product-market-fit-analysis
 
-### Week 17 (5/6 - 5/10):
+### Week 18 (5/6 - 5/10):
 * Removing s3 cache from CATs and replace with local storage solution
 
 ### Week 18 (5/13 - 5/17):
@@ -333,3 +333,19 @@ Data Product(s) CATs are executed by Data Contract deployments with Data Provena
   * Alleviated by "A CAT at its core is a unit of computational work specified by the triplet 1) what the input is, 
     2) what does the computation, and 3) what the output is.  Controllers require feedback, which is currently 
     outside of the scope of a single cat. Any cyclic orchestration must be external to CATs." - BlockScience
+
+### Week 20 (5/27 - 5/31):
+* Review RAG stewardship fictionalization context
+  * https://stewardship-fractalization.gitbook.io/project-planning/workshop-3-chatgpt-with-rag-retrieval-augmented-generation
+* Review Software Governance in to fractional stewardship
+  * https://standard.open-contracting.org/latest/en/governance/
+* Consider a Stewardship Profile that maps to agents within a Multi-agent system
+  * [Multi-agent systemz](https://en.wikipedia.org/wiki/Multi-agent_system)
+* Consider roles as Architectural Resposiblities with respect to [RolePlayer](https://github.com/mzargham/RolePlayer)
+* Review Docker workload on-boarding for cat Refactor
+  * https://docs.bacalhau.org/setting-up/workload-onboarding/container/docker-workload-onboarding
+* Cosider homestar (Everywhere Computer network) for IPVM inclusion for "resilience, certainty or portability"
+  * https://github.com/ipvm-wg/homestar/
+  * https://fission.codes/ecosystem/ipvm/
+  * https://everywhere.computer/
+  * https://docs.ipfs.tech/concepts/cod/#bacalhau
