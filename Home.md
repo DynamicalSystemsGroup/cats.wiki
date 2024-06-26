@@ -317,3 +317,10 @@ Data Product(s) CATs are executed by Data Contract deployments with Data Provena
   * https://github.com/BlockScience/kms-identity
 * Read "A Language for Studying Knowledge Networks: The Ethnography of LLMs"
   * https://kelsienabben.substack.com/p/a-language-for-studying-knowledge?utm_source=post-email-title&publication_id=198759&post_id=144672529&utm_campaign=email-post-title&isFreemail=true&r=23p95&triedRedirect=true&utm_medium=email
+
+### Week 19 (5/19 - 5/24):
+* The Plant is a Transfer Function that accepts an Order as Input and produces and Output with by executing Function (Process) with Executor (Actuator) that executes a Process(es). The Plant exposes the control variable (u(t)) for Control Feedback Loop and the Function (Process) produces the process variable (y(t)). The Process Variable is the Statistical Process Control of CATs Dataset
+  * https://en.wikipedia.org/wiki/Plant_(control_theory)
+  * https://en.wikipedia.org/wiki/Actuator
+  * https://en.wikipedia.org/wiki/Proportional%E2%80%93integral%E2%80%93derivative_controller
+  * https://en.wikipedia.org/wiki/Process_variable
