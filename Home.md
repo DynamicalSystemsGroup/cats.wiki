@@ -168,7 +168,7 @@ Resources:
     * https://en.wikipedia.org/wiki/Commons-based_peer_production
   * Updated CATs architecture, readme, and interactive logs
 
-### Week 12 (3/18 - 3/22):
+### Week 11 (3/18 - 3/22):
 
 * 3/18 - 3/20: Contextualize data contract creation team' role responsibilities into modern roles
 * 3/21 - 3/22: 
@@ -179,7 +179,7 @@ Why should Data Contracts be included in CATs' BOMs for Data Product development
 
 Data Product(s) CATs are executed by Data Contract deployments with Data Provenance by Ordering CATs that are Invoiced within Bills of Materials (BOMs). BOMs are CATs' Content-Addressed Data Provenance record for verifiable data processing and transport on CAT Mesh. Data Contracts will contain BOM lineages and act as headers for Content-Addressed Transformer instances (CATs). Their inclusion of BOMs are necessary for organizations to rapidly mutate Data Products alongside discussions that affect product outcomes and development methodologies. Data Products are mutated during stakeholder discussions about Data Contracts with respect to network policy / protocol. These discussions continuously inform multi-lateral Data Product agreements between stakeholders and collaborators that produce and consume data using BOMs as feedback loop mechanisms for (re)submitting CAT Orders. These discussions should also culminate into a CAT Order of amenable data structures / datasets for which processing is Invoiced within BOMs. Collaborators can participate in data provenance supported product development by Content-Addressing Data as an Asset.
 
-### Week 13 (3/25 - 3/29):
+### Week 12 (3/25 - 3/29):
 
 * 3/25 - 3/27: 
   * Review Bitol's Data Contract examples
@@ -204,7 +204,7 @@ Data Product(s) CATs are executed by Data Contract deployments with Data Provena
     * https://en.wikipedia.org/wiki/Event-driven_programming
     * https://en.wikipedia.org/wiki/Dataflow_programming
 
-### Week 14 (4/1 - 4/5):
+### Week 13 (4/1 - 4/5):
 * 4/1 - 4/3:
   * Research "Stewardship Fractalization" and System Architecture facilitating it and relate it to Data Stewardship
     * https://stewardship-fractalization.gitbook.io/project-planning
@@ -226,7 +226,7 @@ Data Product(s) CATs are executed by Data Contract deployments with Data Provena
 * Review updated CoD Architecture
   * https://docs.bacalhau.org/getting-started/architecture/
 
-### Week 15 (4/8 - 4/12):
+### Week 14 (4/8 - 4/12):
 * Research how Analysts supports domain-oriented ownership in consideration of data procurement
   * https://www.starburst.io/blog/data-mesh-and-starburst-domain-oriented-ownership-architecture/
 * Research "telemetry data pipelines" from starburst.io to contextualize a “telemetry-catalog” in "data lakehouse" as a flatfile store
@@ -239,7 +239,7 @@ Data Product(s) CATs are executed by Data Contract deployments with Data Provena
 * Research GPT to communicate a Federated Governance Model designed to be a GPT
   * https://en.wikipedia.org/wiki/Generative_pre-trained_transformer
 
-### Week 16 (4/15 - 4/19):
+### Week 15 (4/15 - 4/19):
 * 4/15: 
   * Contextualize LLMs and Generative AI for Fractional Data Stewardship
     * https://stewardship-fractalization.gitbook.io/project-planning/generative-ai-chatgpt-claudeai
@@ -270,7 +270,7 @@ Data Product(s) CATs are executed by Data Contract deployments with Data Provena
     * https://github.com/kubernetes-sigs/bom
     
 
-### Week 17 (4/22 - 4/26):
+### Week 16 (4/22 - 4/26):
 * Consider Multi-Agent Conversation for row-wise business function
   * https://arxiv.org/abs/2308.08155
   * https://github.com/langchain-ai/langgraph/blob/main/examples/multi_agent/multi-agent-collaboration.ipynb
@@ -289,7 +289,7 @@ Data Product(s) CATs are executed by Data Contract deployments with Data Provena
 * Review "Engineering for Legitimacy"
   * https://blog.block.science/engineering-for-legitimacy/
 
-### Week 18 (4/29 - 5/4):
+### Week 17 (4/29 - 5/4):
 * Review Scaled and Leveled Stewardship
   * https://stewardship-fractalization.gitbook.io/project-planning/generative-ai-chatgpt-claudeai
 * Review contextualization of reposibilities based on Prompt Engineering Questions & general responsibilities of "Fractional Stewards"
