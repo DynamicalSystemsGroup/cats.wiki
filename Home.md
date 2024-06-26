@@ -327,8 +327,7 @@ Data Product(s) CATs are executed by Data Contract deployments with Data Provena
 * Docker can be executed within an Alpine Linux Docker container ["Docker in Docker" (DinD)] for upcoming cadCAD's nested Block executions as a summation of the control variable (u(t)) that configure CATs Data Product and the summation of the process variable (y(t))
   * https://www.alpinelinux.org/about/
   * https://en.wikipedia.org/wiki/Process_variable
-* Note: Joshua
- [May 23rd at 2:14 PM](https://blockscienceteam.slack.com/archives/C0746FKGH1P/p1716488054024319)
+* Note: "Integral windup particularly occurs as a limitation of physical systems, compared with ideal systems, due to the ideal output being physically impossible (process saturation: the output of the process being limited at the top or bottom of its scale, making the error constant)."
 * Concern: "Integral windup particularly occurs as a limitation of physical systems, compared with ideal systems, due to the ideal output being physically impossible (process [saturation](https://en.wiktionary.org/wiki/saturation): the output of the process being limited at the top or bottom of its scale, making the error constant)."
   * https://en.wikipedia.org/wiki/Integral_windup
   * Alleviated by "A CAT at its core is a unit of computational work specified by the triplet 1) what the input is, 
