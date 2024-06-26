@@ -325,3 +325,5 @@ Data Product(s) CATs are executed by Data Contract deployments with Data Provena
   * https://en.wikipedia.org/wiki/Proportional%E2%80%93integral%E2%80%93derivative_controller
   * https://en.wikipedia.org/wiki/Process_variable
 * Docker can be executed within an Alpine Linux Docker container ["Docker in Docker" (DinD)] for upcoming cadCAD's nested Block executions as a summation of the control variable (u(t)) that configure CATs Data Product and the summation of the process variable (y(t))
+  * https://www.alpinelinux.org/about/
+  * https://en.wikipedia.org/wiki/Process_variable
