@@ -359,6 +359,6 @@ Data Product(s) CATs are executed by Data Contract deployments with Data Provena
 * Implement InfraStructure Sub Component separately
 
 ### Week 23 (6/17 - 6/21):
-* IPFS daemon initated by CAT Node
+* IPFS daemon initiated by CAT Node
 * partially implement function for applying sbom
 * Refactor infrafunction composes Processor & Plant and Infrstructure
