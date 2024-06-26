@@ -358,7 +358,11 @@ Data Product(s) CATs are executed by Data Contract deployments with Data Provena
 * Included data product disciplines to CATs Architectural Quantum for CATs v3
 * Implement InfraStructure Sub Component separately
 
-### Week 23 (6/17 - 6/21):
+### Week 23 (6/17 - 6/26):
 * IPFS daemon initiated by CAT Node
 * partially implement function for applying sbom
 * Refactor infrafunction composes Processor & Plant and Infrstructure
+* Installed KMS locally for cat/rid Integration
+
+### Week 24 (6/24 - 6/28):
+* bring your own cache otherwise it is local (bg: Expanso introduces breaking changes to bacalhau without stable release)
