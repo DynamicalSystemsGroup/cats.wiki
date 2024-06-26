@@ -340,7 +340,7 @@ Data Product(s) CATs are executed by Data Contract deployments with Data Provena
 * Review Software Governance in to fractional stewardship
   * https://standard.open-contracting.org/latest/en/governance/
 * Consider a Stewardship Profile that maps to agents within a Multi-agent system
-  * [Multi-agent systemz](https://en.wikipedia.org/wiki/Multi-agent_system)
+  * [Multi-agent systems](https://en.wikipedia.org/wiki/Multi-agent_system)
 * Consider roles as Architectural Resposiblities with respect to [RolePlayer](https://github.com/mzargham/RolePlayer)
 * Review Docker workload on-boarding for cat Refactor
   * https://docs.bacalhau.org/setting-up/workload-onboarding/container/docker-workload-onboarding
