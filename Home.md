@@ -327,3 +327,4 @@ Data Product(s) CATs are executed by Data Contract deployments with Data Provena
 * Docker can be executed within an Alpine Linux Docker container ["Docker in Docker" (DinD)] for upcoming cadCAD's nested Block executions as a summation of the control variable (u(t)) that configure CATs Data Product and the summation of the process variable (y(t))
   * https://www.alpinelinux.org/about/
   * https://en.wikipedia.org/wiki/Process_variable
+* But ... "A CAT at its core is a unit of computational work specified by the triplet 1) what the input is, 2) what does the computation, and 3) what the output is.  Controllers require feedback, which is currently outside of the scope of a single cat. Any cyclic orchestration must be external to CATs." - BlockScience
