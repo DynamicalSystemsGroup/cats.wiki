@@ -337,11 +337,11 @@ Data Product(s) CATs are executed by Data Contract deployments with Data Provena
 ### Week 20 (5/27 - 5/31):
 * Review RAG stewardship fictionalization context
   * https://stewardship-fractalization.gitbook.io/project-planning/workshop-3-chatgpt-with-rag-retrieval-augmented-generation
-* Review Software Governance in to fractional stewardship
+* Review Software Governance with respect to fractional stewardship
   * https://standard.open-contracting.org/latest/en/governance/
 * Consider a Stewardship Profile that maps to agents within a Multi-agent system
   * [Multi-agent systems](https://en.wikipedia.org/wiki/Multi-agent_system)
-* Consider roles as Architectural Resposiblities with respect to [RolePlayer](https://github.com/mzargham/RolePlayer)
+* Consider roles as Architectural Responsibilities with respect to [RolePlayer](https://github.com/mzargham/RolePlayer)
 * Review Docker workload on-boarding for cat Refactor
   * https://docs.bacalhau.org/setting-up/workload-onboarding/container/docker-workload-onboarding
 * Cosider homestar (Everywhere Computer network) for IPVM inclusion for "resilience, certainty or portability"
