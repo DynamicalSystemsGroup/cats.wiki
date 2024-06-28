@@ -310,7 +310,7 @@ Data Product(s) CATs are executed by Data Contract deployments with Data Provena
 
 ### Week 18 (5/13 - 5/17):
 * Removed s3 cache from CATs and replaced with local storage solution
-* Research Retrieval Augmented Generation (RAG) and how CATs
+* Research adaptive Retrieval Augmented Generation (aRAG)
   * https://vercel.com/guides/retrieval-augmented-generation
   * https://langchain-ai.github.io/langgraph/tutorials/rag/langgraph_adaptive_rag/
 * Reviewed KMS-identity for integration into CATs
