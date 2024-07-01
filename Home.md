@@ -381,7 +381,7 @@ Data Product(s) CATs are executed by Data Contract deployments with Data Provena
 ### Week 24 (6/24 - 6/28):
 * bring your own cache otherwise it is local (bg: Expanso introduces breaking changes to bacalhau without stable release)
 
-**What is the Architectural purpose of CATs as a Function a.k.a. the ACG Function?**
+**What is the Architectural purpose of CATs as a Function a.k.a. the ACG (Monad)[https://en.wikipedia.org/wiki/Monad_(functional_programming)]?**
 
 * **Governance Plane: z(t)** 
   * is for the Stewardship of a Data Product Supply Network of CATs represented as a Directed Acyclic Graph of Data Product Supply
