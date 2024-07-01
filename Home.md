@@ -381,14 +381,14 @@ Data Product(s) CATs are executed by Data Contract deployments with Data Provena
 ### Week 24 (6/24 - 6/28):
 * bring your own cache otherwise it is local (bg: Expanso introduces breaking changes to bacalhau without stable release)
 
-What is the Architectural purpose of CATs (aka the ACG)?
+**What is the Architectural purpose of CATs as a Function a.k.a. the ACG Function?**
 
-**Governance Plane: z(t)** 
-* is for the Stewardship of a Data Product Supply Network of CATs represented as a Directed Acyclic Graph of Data Product Supply
-* **Control Plane: y(t)** 
-  * is for the Networking of what is Produced as a result of Science & Engineering CATs
-  * **Action Plane: x(t)** 
-    * is for the Science & Engineering of Data Transformation as Computational Processing, a.k.a. CATs
+* **Governance Plane: z(t)** 
+  * is for the Stewardship of a Data Product Supply Network of CATs represented as a Directed Acyclic Graph of Data Product Supply
+  * **Control Plane: y(t)** 
+    * is for the Networking of what is Produced as a result of Science & Engineering CATs
+    * **Action Plane: x(t)** 
+      * is for the Science & Engineering of Data Transformation as Computational Processing, a.k.a. CATs
 
 **Multi-Agent Collaboration (MAC) for CATs using Content-Addressable Router (CAR)**
 
