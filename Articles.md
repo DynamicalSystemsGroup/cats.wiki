@@ -78,6 +78,7 @@ Product evolution with dedicated lineage. Governance policy discussions between 
 feedback loops about data production requirements should balance the prioritization of outcomes and methodologies should 
 culminate into an amenable data structure / dataset.
 
+### Week 9 (3/4 - 3/8):
 
 #### “Data as an asset” enables the consumption, production, prosumption of Data Assets on CATs Data Mesh
 
@@ -98,6 +99,8 @@ and catalog “Data as an asset” as searchable and discoverable Data Assets by
 Assets enhances strategic, operational, and analysis informed decision-making by using BOMs as feedback loop mechanisms 
 across domains in a way that suits specific collaborative contexts across organizations.
 
+### Week 11 (3/18 - 3/22):
+
 #### Why should Data Contracts be included in CATs' BOMs for Data Product development on a Data Mesh?
 
 Data Product(s) CATs are executed by Data Contract deployments with Data Provenance by Ordering CATs that are Invoiced 
@@ -113,6 +116,8 @@ also culminate into a CAT Order of amenable data structures / datasets for which
 Collaborators can participate in data provenance supported product development by Content-Addressing Data as an Asset.
 
 ## June:
+
+### Week 24 (6/24 - 6/28):
 
 #### What is the Architectural purpose of CATs as a function?
 
