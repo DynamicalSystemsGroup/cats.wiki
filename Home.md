@@ -121,7 +121,7 @@ Resources:
 * 3/8: Contextualize Ocean Protocol & CATs Architecture with prosumption
   * https://docs.oceanprotocol.com/developers/architecture 
   * https://en.wikipedia.org/wiki/Prosumer
-* #### Article: [“Data as an asset” enables the consumption, production, prosumption of Data Assets on CATs Data Mesh](https://github.com/BlockScience/cats/wiki/Articles#data-as-an-asset-enables-the-consumption-production-prosumption-of-data-assets-on-cats-data-mesh)
+* #### Wrote Article: [“Data as an asset” enables the consumption, production, prosumption of Data Assets on CATs Data Mesh](https://github.com/BlockScience/cats/wiki/Articles#data-as-an-asset-enables-the-consumption-production-prosumption-of-data-assets-on-cats-data-mesh)
 
 Resources:
 * https://www.youtube.com/watch?v=uv52swYfStU&t=6s
@@ -159,7 +159,7 @@ Resources:
   * Contextualize modern data contract creation team' role responsibilities into CATs Control and Action planes for an 
   operational model for the placement of Data Stewardship responsibilities
   * Communicate the value of Data Contract inclusion in BOM bellow.
-* #### Article: [Why should Data Contracts be included in CATs' BOMs for Data Product development on a Data Mesh?](https://github.com/BlockScience/cats/wiki/Articles#why-should-data-contracts-be-included-in-cats-boms-for-data-product-development-on-a-data-mesh)
+* #### Wrote Article: [Why should Data Contracts be included in CATs' BOMs for Data Product development on a Data Mesh?](https://github.com/BlockScience/cats/wiki/Articles#why-should-data-contracts-be-included-in-cats-boms-for-data-product-development-on-a-data-mesh)
 
 ### Week 12 (3/25 - 3/29):
 * 3/25 - 3/27: 
