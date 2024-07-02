@@ -77,3 +77,23 @@ A Data Contract is a Service agreement between producer and consumer with attrib
 Product evolution with dedicated lineage. Governance policy discussions between data producers and consumers in policy 
 feedback loops about data production requirements should balance the prioritization of outcomes and methodologies should 
 culminate into an amenable data structure / dataset.
+
+
+#### “Data as an asset” enables the consumption, production, prosumption of Data Assets on CATs Data Mesh
+
+“Data as an asset” [0.](https://atlan.com/data-as-an-asset/) conceptually emphasizes recognizing and treating data as a 
+strategic investment organizations can leverage to deliver future economic benefits by enabling the consumption, 
+production, [prosumption](https://en.wikipedia.org/wiki/Prosumer) of ones own data as an asset. Prosumption is the consumption and production of value, "either 
+for self-consumption or consumption by others, and can receive implicit or explicit incentives from organizations 
+involved in the exchange." [1.](https://doi.org/10.1108/JOSM-05-2020-0155)
+
+The availability of high-quality and domain-specified Data Assets enables Data Products on inter-connected CAT Nodes on 
+CATs Data Mesh to facilitate cross-functional asset utilization within Data Initiatives in a way that support Data 
+Sovereignty. "Data sovereignty refers to a group or individual’s right to control and maintain their own data, which 
+includes the collection, storage, and interpretation of data." [2.](https://www.nnlm.gov/guides/data-glossary/data-sovereignty#:~:text=Definition,storage%2C%20and%20interpretation%20of%20data.)
+
+Registering and cataloging CATs can accelerate innovative Data Product creation and facilitate Data Sovereignty in Data 
+Initiatives that discover and utilize “Data as an asset”. Data Products use and operate CAT Nodes to produce, register, 
+and catalog “Data as an asset” as searchable and discoverable Data Assets by Data Products on CATs Data Mesh. CATs Data 
+Assets enhances strategic, operational, and analysis informed decision-making by using BOMs as feedback loop mechanisms 
+across domains in a way that suits specific collaborative contexts across organizations.
