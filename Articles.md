@@ -97,3 +97,17 @@ Initiatives that discover and utilize “Data as an asset”. Data Products use 
 and catalog “Data as an asset” as searchable and discoverable Data Assets by Data Products on CATs Data Mesh. CATs Data 
 Assets enhances strategic, operational, and analysis informed decision-making by using BOMs as feedback loop mechanisms 
 across domains in a way that suits specific collaborative contexts across organizations.
+
+#### Why should Data Contracts be included in CATs' BOMs for Data Product development on a Data Mesh?
+
+Data Product(s) CATs are executed by Data Contract deployments with Data Provenance by Ordering CATs that are Invoiced 
+within Bills of Materials (BOMs). BOMs are CATs' Content-Addressed Data Provenance record for verifiable data processing 
+and transport on CAT Mesh. Data Contracts will contain BOM lineages and act as headers for Content-Addressed Transformer 
+instances (CATs). Their inclusion of BOMs are necessary for organizations to rapidly mutate Data Products alongside 
+discussions that affect product outcomes and development methodologies. 
+
+Data Products are mutated during stakeholder discussions about Data Contracts with respect to network policy / protocol. 
+These discussions continuously inform multi-lateral Data Product agreements between stakeholders and collaborators that 
+produce and consume data using BOMs as feedback loop mechanisms for (re)submitting CAT Orders. These discussions should 
+also culminate into a CAT Order of amenable data structures / datasets for which processing is Invoiced within BOMs. 
+Collaborators can participate in data provenance supported product development by Content-Addressing Data as an Asset.
