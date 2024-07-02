@@ -111,3 +111,14 @@ These discussions continuously inform multi-lateral Data Product agreements betw
 produce and consume data using BOMs as feedback loop mechanisms for (re)submitting CAT Orders. These discussions should 
 also culminate into a CAT Order of amenable data structures / datasets for which processing is Invoiced within BOMs. 
 Collaborators can participate in data provenance supported product development by Content-Addressing Data as an Asset.
+
+## June:
+
+#### What is the Architectural purpose of CATs as a function?
+
+* **Governance Plane: z(t)** 
+  * is for the Stewardship of a Data Product Supply Network of CATs represented as a Directed Acyclic Graph of Data Product Supply
+  * **Control Plane: y(t)** 
+    * is for the Networking of what is Produced as a result of Science & Engineering CATs
+    * **Action Plane: x(t)** 
+      * is for the Science & Engineering of Data Transformation as Computational Processing, a.k.a. CATs
