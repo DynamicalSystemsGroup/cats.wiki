@@ -63,7 +63,7 @@ Structure’s Ray Cluster Deployment  on Kubernetese, BOM Initialization, CAT No
   * Attended Protocol Labs project updates
 * 2/16: 
   * Research System Architecture layers and wrote notes as Data Contract Article for CATs
-* #### Wrote Article: [What does a CATs data contract do?](https://github.com/BlockScience/cats/wiki/Articles#what-does-a-cats-data-contract-do)
+* **Wrote Article:** [What does a CATs data contract do?](https://github.com/BlockScience/cats/wiki/Articles#what-does-a-cats-data-contract-do)
 
 Data Mesh Resources:
 * “Inside a Data Contract”: https://www.youtube.com/watch?v=ye4geXMuJKs
@@ -81,7 +81,7 @@ System Architecture:
 ### Week 7 (2/19 - 2/23):
 * 2/19 - 2/21: Contextualize value of BOM within the context of Data as a Product that contains Data Contracts
 * 2/22 - 2/23: Updated Readme informed by examples of Data Assets within the context of Machine-Readable Cataloging
-* #### Wrote Article: [What is a Content-Addressed Data Asset (CADA)?](https://github.com/BlockScience/cats/wiki/Articles#what-is-a-content-addressed-data-asset-cada)
+* **Wrote Article:** [What is a Content-Addressed Data Asset (CADA)?](https://github.com/BlockScience/cats/wiki/Articles#what-is-a-content-addressed-data-asset-cada)
 
 Resources:
 * https://www.loc.gov/marc/umb/um01to06.html
@@ -104,7 +104,7 @@ Resources:
   * https://developer.confluent.io/courses/data-mesh/data-ownership/
   * https://en.wikipedia.org/wiki/Conway%27s_law
 * 3/1: Review Data Column Lineage value to in establishing Domain-Oriented Ownership in CATs Invoice in a way that makes BOM’s searchable and discoverable
-* #### Wrote Article: [What makes CATs Governable by including BOMs within Data Product’s Data Contracts?](https://github.com/BlockScience/cats/wiki/Articles#what-makes-cats-governable-by-including-boms-within-data-products-data-contracts)
+* **Wrote Article:** [What makes CATs Governable by including BOMs within Data Product’s Data Contracts?](https://github.com/BlockScience/cats/wiki/Articles#what-makes-cats-governable-by-including-boms-within-data-products-data-contracts)
 
 ### Week 9 (3/4 - 3/8):
 * 3/4: Contextualize “Data as an asset” with CATs Architecture
@@ -121,7 +121,7 @@ Resources:
 * 3/8: Contextualize Ocean Protocol & CATs Architecture with prosumption
   * https://docs.oceanprotocol.com/developers/architecture 
   * https://en.wikipedia.org/wiki/Prosumer
-* #### Wrote Article: [“Data as an asset” enables the consumption, production, prosumption of Data Assets on CATs Data Mesh](https://github.com/BlockScience/cats/wiki/Articles#data-as-an-asset-enables-the-consumption-production-prosumption-of-data-assets-on-cats-data-mesh)
+* **Wrote Article:** [“Data as an asset” enables the consumption, production, prosumption of Data Assets on CATs Data Mesh](https://github.com/BlockScience/cats/wiki/Articles#data-as-an-asset-enables-the-consumption-production-prosumption-of-data-assets-on-cats-data-mesh)
 
 Resources:
 * https://www.youtube.com/watch?v=uv52swYfStU&t=6s
@@ -159,7 +159,7 @@ Resources:
   * Contextualize modern data contract creation team' role responsibilities into CATs Control and Action planes for an 
   operational model for the placement of Data Stewardship responsibilities
   * Communicate the value of Data Contract inclusion in BOM bellow.
-* #### Wrote Article: [Why should Data Contracts be included in CATs' BOMs for Data Product development on a Data Mesh?](https://github.com/BlockScience/cats/wiki/Articles#why-should-data-contracts-be-included-in-cats-boms-for-data-product-development-on-a-data-mesh)
+* **Wrote Article:** [Why should Data Contracts be included in CATs' BOMs for Data Product development on a Data Mesh?](https://github.com/BlockScience/cats/wiki/Articles#why-should-data-contracts-be-included-in-cats-boms-for-data-product-development-on-a-data-mesh)
 
 ### Week 12 (3/25 - 3/29):
 * 3/25 - 3/27: 
