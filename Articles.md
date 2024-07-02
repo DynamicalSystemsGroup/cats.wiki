@@ -138,7 +138,7 @@ Collaborators can participate in data provenance supported product development b
     * Action Plane: x(t)
       * CAT Functions can be defined as LangGraph Call Tools executed by LangGraphs Tool Node 
       * CAT Factory produces CAT Executors integrated with LangGraphs Tool Executor.
-    * Control Plane: y(t) [aka Content-Addressable Router (CAR)]
+    * Control Plane: y(t) \[aka Content-Addressable Router (CAR)\]
       * CAR integrated with LangGraphs Router.
       * cadCAD (Network) Policies aka “Algorithmic Suggestions” can be deployed on LangGraphs Agent Nodes with specified 
       Domain-Name references as Rule Asset RIDs
