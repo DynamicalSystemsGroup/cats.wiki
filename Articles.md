@@ -4,7 +4,7 @@
 
 ### Week 6 (2/12 - 2/16):
 
-What does a CATs data contract do?
+### What does a CATs data contract do?
 
 Data Contract is a Service agreement between producer and consumer with attribute dependencies for downstream Data 
 Product evolution with dedicated lineage. A data contracts can provide tools for collaboration on data requirements as 
