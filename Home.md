@@ -386,7 +386,7 @@ Resources:
 Note Ray logging for inclusion in CATs
   * https://docs.ray.io/en/master/ray-observability/user-guides/configure-logging.html#logging-directory-structure
 
-### Week 26 (6/8 - 6/12):
+### Week 26 (7/8 - 7/12):
 * Investigating kubray helm chart not being available due to Github server connectivity issues and trying 
 alternative chart sources:
   * Old Sources: 
