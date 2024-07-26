@@ -372,3 +372,27 @@ Resources:
 * reviewed pid controller to suggest the Architectural purpose of CATs in consideration of a [Monad](https://en.wikipedia.org/wiki/Monad_(functional_programming))
 * Expressed [Architectural purpose of CATs data mesh as a function](https://github.com/BlockScience/cats/wiki/Articles#what-is-the-architectural-purpose-of-cats-as-a-function)
 * Described design for [Multi-Agent Collaboration (MAC) for CATs using Content-Addressable Router (CAR)](https://github.com/BlockScience/cats/wiki/Articles#multi-agent-collaboration-mac-for-cats-using-content-addressable-router-car)
+
+## July:
+
+### Week 25 (7/1 - 7/5):
+* Contextualize CATs explanation with "Data Mesh Architecture: Interoperability, Co-Operation, and Co-Regulation"
+  * https://papers.ssrn.com/sol3/papers.cfm?abstract_id=4880709
+* Contextualize PID Controler within the context of CATs & cadCAD
+  * https://en.wikipedia.org/wiki/Proportional%E2%80%93integral%E2%80%93derivative_controller
+  * https://www.omega.com/en-us/resources/pid-controllers#
+* Consider a Monadic Transfomer for CATs
+  * https://en.wikipedia.org/wiki/Monad_(functional_programming) 
+Note Ray logging for inclusion in CATs
+  * https://docs.ray.io/en/master/ray-observability/user-guides/configure-logging.html#logging-directory-structure
+
+### Week 26 (6/8 - 6/12):
+* Investigating kubray helm chart not being available due to Github server connectivity issues and trying 
+alternative chart sources:
+  * Old Sources: 
+    * https://artifacthub.io/packages/helm/kuberay-operator/kuberay-operator
+    * 404: https://ray-project.github.io/kuberay-helm/ 
+  * Alternative Sources: 
+    * https://artifacthub.io/packages/helm/bitnami/kuberay
+    * https://github.com/ray-project/kuberay-helm
+  * Conclusion: Consider a chart directly from a cloned kuberay repo offline or hosting elsewhere
