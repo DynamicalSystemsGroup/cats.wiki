@@ -396,3 +396,16 @@ alternative chart sources:
     * https://artifacthub.io/packages/helm/bitnami/kuberay
     * https://github.com/ray-project/kuberay-helm
   * Conclusion: Consider a chart directly from a cloned kuberay repo offline or hosting elsewhere
+
+### Week 27 (7/15 - 7/19):
+* Research Jan.AI, ChatRTX and Nvidia RTX Technology and RAG explanation
+  * https://jan.ai/
+  * https://blogs.nvidia.com/blog/what-is-retrieval-augmented-generation/
+    * https://www.nvidia.com/en-us/design-visualization/technologies/rtx/
+* Investigated machine types for ChatRTX and JanAI on AWS and GCP and chose GCP for both due to lack of AWS EC2 availability for G3 instances (GPU graphics instances)
+  * AWS: Determined hardware configuration for AWS as well as bootstrapped dependencies for and built JanAI on Ubuntu 22.04 and ChatRTX on Windows Server 2022 from source on EC2 G3 instances 
+    * Launched Jan.AI from source & Docker container with the attempt to get the back-end and front end service online to be demo-able
+      * Requested appropriate CPU count increase to the GPU memory instance request to G4 and above
+  * GCP: Repeated AWS with GCP N1 VMs with GPU Models for core bootstrapping
+  * Results: Services online but did not render html
+* Attended ["Multimodal RAG with Milvus + Ray Data + UForm tiny encoders"](https://www.meetup.com/generative-ai-on-aws-meetup-new-york/events/298969885/?eventOrigin=your_events)
