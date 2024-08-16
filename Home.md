@@ -401,7 +401,8 @@ alternative chart sources:
 * Research Jan.AI, ChatRTX and Nvidia RTX Technology and RAG explanation
   * https://jan.ai/
   * https://blogs.nvidia.com/blog/what-is-retrieval-augmented-generation/
-    * https://www.nvidia.com/en-us/design-visualization/technologies/rtx/
+    * https://github.com/NVIDIA/ChatRTX
+      * https://www.nvidia.com/en-us/design-visualization/technologies/rtx/
 * Investigated machine types for ChatRTX and JanAI on AWS and GCP and chose GCP for both due to lack of AWS EC2 availability for G3 instances (GPU graphics instances)
   * AWS: Determined hardware configuration for AWS as well as bootstrapped dependencies for and built JanAI on Ubuntu 22.04 and ChatRTX on Windows Server 2022 from source on EC2 G3 instances 
     * Launched Jan.AI from source & Docker container with the attempt to get the back-end and front end service online to be demo-able
