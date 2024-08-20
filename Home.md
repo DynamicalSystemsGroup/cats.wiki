@@ -419,6 +419,10 @@ alternative chart sources:
   * Developed Jan.ai dependency installation scripts for N1 VMs and Nvidia T4 Graphics cards with appropriate Nvidia Drivers and CUDA toolkits
   * Created firewall rule for Jan.AI and ChatRTX to render html in browser via TCP  
   * Results: Discovered false Port exposure in documentation to set the URL and got Rest API server online with rendered an html report page without fron-end rendering html
+  * https://github.com/janhq/jan/issues/2005
+  * https://github.com/janhq/jan/issues/2838
+  * https://github.com/janhq/jan/issues/2806
+  * https://github.com/janhq/jan/pull/2093
 
 ### Week 29 (7/29 - 8/02):
 * Built and launched Jan.AI on Ubuntu 22.04 with both Docker Compose and Kubernetes in GCP with the attempt to get the back-end and front end service online to be demo-able
@@ -426,7 +430,9 @@ alternative chart sources:
 * Refactored Jan.ai dependency installation scripts for N1 VMs and Nvidia T4 Graphics cards with appropriate Nvidia Drivers and CUDA toolkits
   * Sourced pre-configured Nvidia driver and CUDA dependency installation scripts from GCP in preparation for GCP support case for front-end html not rendering
   * Created new firewall rule for Jan.AI to render html in browser via TCP to accommodate all ports in consideration of false Port exposure documentation
-  * Results: Rest API online with rendered an html report page without fron-end rendering html
+  * Results: Rest API online and front-end with rendered an html pages BUT with a "Preparing Update..." [Loading] bug despite fulfilling documentation requirements in Ubuntu 22.04
+    * https://github.com/janhq/jan/issues/2838
+    * https://github.com/janhq/jan/issues/2509
 * Launched Jan.AI on Kubernetes with a local Kind cluster on Ubuntu 20.04
   * Results: Rest API server & front-end online and rendering html
   
