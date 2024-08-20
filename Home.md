@@ -419,7 +419,4 @@ alternative chart sources:
   * sourced pre-configured dependency installation scripts in preperation for GCP support case for front-end html not rendering
   * Results: Discovered error in documentation of Port exposure and got Server online from source and with docker compose
 
-### Week 29 (7/29 - 8/02):
-* k8s
-
 
