@@ -405,18 +405,30 @@ alternative chart sources:
       * https://www.nvidia.com/en-us/design-visualization/technologies/rtx/
 * Investigated machine types for ChatRTX and JanAI on AWS and GCP and chose GCP for both due to lack of AWS EC2 availability for G3 instances (GPU graphics instances)
   * AWS: Determined hardware configuration for AWS as well as bootstrapped dependencies for and built JanAI on Ubuntu 22.04 and ChatRTX on Windows Server 2022 from source on EC2 G3 instances 
-    * Launched Jan.AI from source & Docker container with the attempt to get the back-end and front end service online to be demo-able
+    * Built and launched Jan.AI on Ubuntu 22.04 from source & within Docker container on GCP with the attempt to get the back-end and front end service online to be demo-able
       * Requested appropriate CPU count increase to the GPU memory instance request to G4 and above
-  * GCP: Repeated the ChatRTX part of AWS experiment on GCP - Configured dependency installation scripts N1 VMs and Nvidia T4 Graphics cards (to save money while bootstrapping only) with appropriate Nvidia Drivers and CUDA toolkits
+  * GCP: Repeated the ChatRTX part of AWS experiment on GCP - Configured dependency installation scripts N1 VMs and Nvidia T4 Graphics cards [*] with appropriate Nvidia Drivers and CUDA toolkits
     * Nvidia hardware verification: EfficientNet v1 For TensorFlow 2.6
        * https://github.com/NVIDIA/DeepLearningExamples/blob/master/TensorFlow2/Classification/ConvNets/efficientnet_v1/README.md
+    * [*] Although off requirement for ChatRTX, the chosen GPU hardware would save money while bootstrapping only in consideration of Jan.ai for which the GPU hardware is appropriate for
   * Results: Services online but did not render html
 * Attended ["Multimodal RAG with Milvus + Ray Data + UForm tiny encoders"](https://www.meetup.com/generative-ai-on-aws-meetup-new-york/events/298969885/?eventOrigin=your_events)
 
 ### Week 28 (7/22 - 7/26):
-* GCP: Repeated the Jan.ai part of AWS experiment on GCP from previous week
-  * Configured and sourced pre-configured dependency installation scripts for N1 VMs and Nvidia T4 Graphics cards (to save money while bootstrapping only) with appropriate Nvidia Drivers and CUDA toolkits
-  * sourced pre-configured dependency installation scripts in preperation for GCP support case for front-end html not rendering
-  * Results: Discovered error in documentation of Port exposure and got Server online from source and with docker compose
+* Built and launched Jan.AI on Ubuntu 22.04 with Docker Compose in GCP with the attempt to get the back-end and front end service online to be demo-able
+  * Developed Jan.ai dependency installation scripts for N1 VMs and Nvidia T4 Graphics cards with appropriate Nvidia Drivers and CUDA toolkits
+  * Created firewall rule for Jan.AI and ChatRTX to render html in browser via TCP  
+  * Results: Discovered false Port exposure in documentation to set the URL and got Rest API server online with rendered an html report page without fron-end rendering html
+
+### Week 29 (7/29 - 8/02):
+* Built and launched Jan.AI on Ubuntu 22.04 with both Docker Compose and Kubernetes in GCP with the attempt to get the back-end and front end service online to be demo-able
+* Forked Jan.ai to BlockScience Organization and reverted to previous commit due to maintainers removing Docker and Kubernetes build resources and associated documentation
+* Refactored Jan.ai dependency installation scripts for N1 VMs and Nvidia T4 Graphics cards with appropriate Nvidia Drivers and CUDA toolkits
+  * Sourced pre-configured Nvidia driver and CUDA dependency installation scripts from GCP in preparation for GCP support case for front-end html not rendering
+  * Created new firewall rule for Jan.AI to render html in browser via TCP to accommodate all ports in consideration of false Port exposure documentation
+  * Results: Rest API online with rendered an html report page without fron-end rendering html
+* Launched Jan.AI on Kubernetes with a local Kind cluster on Ubuntu 20.04
+  * Results: Rest API server & front-end online and rendering html
+  
 
 
