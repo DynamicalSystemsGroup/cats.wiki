@@ -407,8 +407,19 @@ alternative chart sources:
   * AWS: Determined hardware configuration for AWS as well as bootstrapped dependencies for and built JanAI on Ubuntu 22.04 and ChatRTX on Windows Server 2022 from source on EC2 G3 instances 
     * Launched Jan.AI from source & Docker container with the attempt to get the back-end and front end service online to be demo-able
       * Requested appropriate CPU count increase to the GPU memory instance request to G4 and above
-  * GCP: Repeated AWS with GCP N1 VMs with GPU Models for ChatRTX and Nvidia Graphics card bootstrapping
+  * GCP: Repeated the ChatRTX part of AWS experiment on GCP - Configured dependency installation scripts N1 VMs and Nvidia T4 Graphics cards (to save money while bootstrapping only) with appropriate Nvidia Drivers and CUDA toolkits
     * Nvidia hardware verification: EfficientNet v1 For TensorFlow 2.6
        * https://github.com/NVIDIA/DeepLearningExamples/blob/master/TensorFlow2/Classification/ConvNets/efficientnet_v1/README.md
   * Results: Services online but did not render html
 * Attended ["Multimodal RAG with Milvus + Ray Data + UForm tiny encoders"](https://www.meetup.com/generative-ai-on-aws-meetup-new-york/events/298969885/?eventOrigin=your_events)
+
+### Week 28 (7/22 - 7/26):
+* GCP: Repeated the Jan.ai part of AWS experiment on GCP from previous week
+  * Configured and sourced pre-configured dependency installation scripts for N1 VMs and Nvidia T4 Graphics cards (to save money while bootstrapping only) with appropriate Nvidia Drivers and CUDA toolkits
+  * sourced pre-configured dependency installation scripts in preperation for GCP support case for front-end html not rendering
+  * Results: Discovered error in documentation of Port exposure and got Server online from source and with docker compose
+
+### Week 29 (7/29 - 8/02):
+* k8s
+
+
