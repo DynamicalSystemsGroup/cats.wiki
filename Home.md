@@ -438,17 +438,15 @@ alternative chart sources:
 * Launched Jan.AI on Kubernetes with a local Kind cluster on Ubuntu 20.04
   * Result: Rest API server & front-end online and rendering html
 * Launched pre-built Jan.AI on Ubuntu 22.04 using GCP Compute
-  * Result: Succeeded! 
-    * Rest API & Back_End online and front-end with rendered an html pages WITHOUT a "Preparing Update..." 
+  * Result:  
+    * Verified Deployment Rest API & Back_End online and front-end with rendered an html pages WITHOUT a "Preparing Update..." 
     [Loading] bug WITH rendered front-end html!
 
 ### Week 29 (8/05 - 8/09):
 * Launched pre-built Jan.AI on Ubuntu 22.04 using GCP Compute
-  * Result: Succeeded! 
-    * Rest API & Back_End online and front-end with rendered an html pages WITHOUT a "Preparing Update..." 
-    [Loading] bug WITH rendered front-end html!
-  * Objective pivot: 
+  * Result: Objective pivot - jan.ai doesn't process multiple in a directory unless scaled or feature added to do so (potential feature request) 
 * Built ChatRTX Backend from source on Windows Server 2022 (based on Windows 10) using GCP Compute GCP with the attempt to get the back-end and front end service online to be demo-able
+  * ... 
 
 
 
