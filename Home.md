@@ -398,12 +398,12 @@ alternative chart sources:
   * Conclusion: Consider a chart directly from a cloned kuberay repo offline or hosting elsewhere
 
 ### Week 27 (7/15 - 7/19):
-* Research Jan.AI, ChatRTX and Nvidia RTX Technology and RAG explanation
+* Research Jan.AI, ChatRTX, and Nvidia RTX Technology and RAG explanation to Generate CATs with the inclusion of CAT BOM CIDs in publications
   * https://jan.ai/
   * https://blogs.nvidia.com/blog/what-is-retrieval-augmented-generation/
     * https://github.com/NVIDIA/ChatRTX
       * https://www.nvidia.com/en-us/design-visualization/technologies/rtx/
-* Investigated machine types for ChatRTX and JanAI on AWS and GCP and chose GCP for both due to lack of AWS EC2 availability for G3 instances (GPU graphics instances)
+* Investigated machine types for ChatRTX and JanAI using AWS EC@ and GCP Compute; Chose GCP Compute for both due to lack of EC2 availability for G3 instances (GPU graphics instances)
   * AWS: Determined hardware configuration for AWS as well as bootstrapped dependencies for and built JanAI on Ubuntu 22.04 and ChatRTX on Windows Server 2022 from source on EC2 G3 instances 
     * Built and launched Jan.AI on Ubuntu 22.04 from source & within Docker container on GCP with the attempt to get the back-end and front end service online to be demo-able
       * Requested appropriate CPU count increase to the GPU memory instance request to G4 and above
@@ -411,14 +411,14 @@ alternative chart sources:
     * Nvidia hardware verification: EfficientNet v1 For TensorFlow 2.6
        * https://github.com/NVIDIA/DeepLearningExamples/blob/master/TensorFlow2/Classification/ConvNets/efficientnet_v1/README.md
     * [*] Although off requirement for ChatRTX, the chosen GPU hardware would save money while bootstrapping only in consideration of Jan.ai for which the GPU hardware is appropriate for
-  * Results: Services online but did not render html
+  * Result: Services online but did not render html
 * Attended ["Multimodal RAG with Milvus + Ray Data + UForm tiny encoders"](https://www.meetup.com/generative-ai-on-aws-meetup-new-york/events/298969885/?eventOrigin=your_events)
 
 ### Week 28 (7/22 - 7/26):
-* Built and launched Jan.AI on Ubuntu 22.04 with Docker Compose in GCP with the attempt to get the back-end and front end service online to be demo-able
+* Built and launched Jan.AI on Ubuntu 22.04 with Docker Compose using GCP Compute with the attempt to get the back-end and front end service online to be demo-able
   * Developed Jan.ai dependency installation scripts for N1 VMs and Nvidia T4 Graphics cards with appropriate Nvidia Drivers and CUDA toolkits
   * Created firewall rule for Jan.AI and ChatRTX to render html in browser via TCP  
-  * Results: Discovered false Port exposure in documentation to set the URL and got Rest API server online with rendered an html report page without fron-end rendering html
+  * Result: Discovered false Port exposure in documentation to set the URL and got Rest API server online with rendered an html report page without fron-end rendering html
   * https://github.com/janhq/jan/issues/2005
   * https://github.com/janhq/jan/issues/2838
   * https://github.com/janhq/jan/issues/2806
@@ -426,15 +426,30 @@ alternative chart sources:
 
 ### Week 29 (7/29 - 8/02):
 * Built and launched Jan.AI on Ubuntu 22.04 with both Docker Compose and Kubernetes in GCP with the attempt to get the back-end and front end service online to be demo-able
-* Forked Jan.ai to BlockScience Organization and reverted to previous commit due to maintainers removing Docker and Kubernetes build resources and associated documentation
-* Refactored Jan.ai dependency installation scripts for N1 VMs and Nvidia T4 Graphics cards with appropriate Nvidia Drivers and CUDA toolkits
-  * Sourced pre-configured Nvidia driver and CUDA dependency installation scripts from GCP in preparation for GCP support case for front-end html not rendering
-  * Created new firewall rule for Jan.AI to render html in browser via TCP to accommodate all ports in consideration of false Port exposure documentation
-  * Results: Rest API online and front-end with rendered an html pages BUT with a "Preparing Update..." [Loading] bug despite fulfilling documentation requirements in Ubuntu 22.04
+  * Forked Jan.ai to BlockScience Organization and reverted to previous commit due to maintainers removing Docker 
+  and Kubernetes build resources and associated documentation
+  * Refactored Jan.ai dependency installation scripts for N1 VMs and Nvidia T4 Graphics cards with appropriate 
+  Nvidia Drivers and CUDA toolkits
+    * Sourced pre-configured Nvidia driver and CUDA dependency installation scripts from GCP in preparation for GCP support case for front-end html not rendering
+    * Created new firewall rule for Jan.AI to render html in browser via TCP to accommodate all ports in consideration of false Port exposure documentation
+  * Result: Rest API online and front-end with rendered an html pages BUT with a "Preparing Update..." [Loading] bug despite fulfilling documentation requirements in Ubuntu 22.04
     * https://github.com/janhq/jan/issues/2838
     * https://github.com/janhq/jan/issues/2509
 * Launched Jan.AI on Kubernetes with a local Kind cluster on Ubuntu 20.04
-  * Results: Rest API server & front-end online and rendering html
-  
+  * Result: Rest API server & front-end online and rendering html
+* Launched pre-built Jan.AI on Ubuntu 22.04 using GCP Compute
+  * Result: Succeeded! 
+    * Rest API & Back_End online and front-end with rendered an html pages WITHOUT a "Preparing Update..." 
+    [Loading] bug WITH rendered front-end html!
+
+### Week 29 (8/05 - 8/09):
+* Launched pre-built Jan.AI on Ubuntu 22.04 using GCP Compute
+  * Result: Succeeded! 
+    * Rest API & Back_End online and front-end with rendered an html pages WITHOUT a "Preparing Update..." 
+    [Loading] bug WITH rendered front-end html!
+  * Objective pivot: 
+* Built ChatRTX Backend from source on Windows Server 2022 (based on Windows 10) using GCP Compute GCP with the attempt to get the back-end and front end service online to be demo-able
+
+
 
 
