@@ -442,12 +442,31 @@ alternative chart sources:
     * Verified Deployment Rest API & Back_End online and front-end with rendered an html pages WITHOUT a "Preparing Update..." 
     [Loading] bug WITH rendered front-end html!
 
+## August:
+
 ### Week 29 (8/05 - 8/09):
 * Launched pre-built Jan.AI on Ubuntu 22.04 using GCP Compute
   * Result: Objective pivot - jan.ai doesn't process multiple in a directory unless scaled or feature added to do so (potential feature request) 
-* Built ChatRTX Backend from source on Windows Server 2022 (based on Windows 10) using GCP Compute GCP with the attempt to get the back-end and front end service online to be demo-able
-  * ... 
+* Built ChatRTX Backend from source on Windows Server 2022 (based on Windows 10) using GCP Compute GCP with the attempt to get the back-end and front end service online to be demo-able.
+  * Tried all the previously supported machine types in the release notes: https://docs.nvidia.com/vgpu/qvws/latest/qvws-release-notes-google-cloud-platform/index.html#cloud-service-images
+  * This was an attempt to recreate a deprecated version of GCP's NVIDIA RTX Virtual 
+  Workstation (on Windows Server 2019) using the following:
+    * https://docs.nvidia.com/vgpu/qvws/latest/qvws-quick-start-guide-google-cloud-platform/index.html
+    * https://docs.nvidia.com/vgpu/qvws/latest/qvws-release-notes-google-cloud-platform/index.html
+    * https://console.cloud.google.com/marketplace/details/nvidia/nvidia-quadro-vws-win2019
+    * https://github.com/NVIDIA/ChatRTX/tree/release/0.4.0
+      * https://github.com/NVIDIA/ChatRTX/tree/release/0.4.0/ChatRTX_APIs
+* Noteted NVIDIA's Canvas requirements:
+* Reviewed ChatRTX User Guide: https://nvidia.custhelp.com/app/answers/detail/a_id/5542 https://nvidia.custhelp.com/app/answers/detail/a_id/5105/related/1/session/L2F2LzEvdGltZS8xNzIzMDYyMDQ1L2dlbi8xNzIzMDYyMDQ1L3NpZC9mVURYdUptbm9STGJYSFNQZlVRZUZGZXk1M2t2JTdFbXluWVZ3cmd4WmtsY1YlN0VCWHlET1hhSFdzTDRKMzk5SzVROWVNTzhScU8xTlpwR1U5eTlwbXFZOVVEX3JQaE8xNVlZcjBJWm1QNGFMVkY4VEd4bFJJX0VZWlR3JTIxJTIx
+* Results: Executed the following to validate the backend installations to be prompted to "Enter your query (type 'exit' to quit): " with the input `query` "Unable to generate a response: ..."
+  * https://github.com/NVIDIA/ChatRTX/blob/release/0.4.0/ChatRTX_APIs/ChatRTX/examples/rag.py
 
-
-
-
+### Week 30 (8/12 - 8/16):
+* Built ChatRTX Application from source as well as downloaded and launched pre-built ChatRTX Application on Windows Server 2022 (based on Windows 10) using GCP Compute GCP with the attempt to get the back-end and front end service online to be demo-able.
+  * Tried all the previously supported machine types in the release notes as well as A-Series which is not recommended in the following document: https://docs.nvidia.com/vgpu/qvws/latest/qvws-release-notes-google-cloud-platform/index.html#cloud-service-images
+  * Resources:
+    * Build App: https://github.com/NVIDIA/ChatRTX/tree/release/0.4.0/ChatRTX_App
+    * Build App from front-end development: https://github.com/NVIDIA/ChatRTX/tree/release/0.4.0/ChatRTX_App/ChatRTXUI
+  * Note ChatRTX Features: https://github.com/NVIDIA/ChatRTX/tree/release/0.4.0/ChatRTX_APIs
+  * Result: False report that my GPU was not a member of the "Ampere and above GPU Family"
+    * Conclusion: NVIDIA App is strictly enforcing GeForce RTX 3xxx, 4xxx, and above which is not available on GCP or AWS 
