@@ -156,7 +156,6 @@ Collaborators can participate in data provenance supported product development b
 
 - **Design Description:** *[revised design context from June, Week 24](#june)*
   - CATs and LangGraphs integration can enable a row wise business function as a Chart Tool of Multi-Agent Collaboration (MAC) if CAT Orders act as a Transfer (Network) Function implemented as an OOP Command Pattern for which CATs Ingress and Egress sub-processes can be executed by CATs’ Content-Addressable Router (CAR).
-  - *[Design context: June, Week 24](../articles.md#june)*
   - **Architectural Considerations:** CATs can inform business decisions given the following:
     - **Governance Plane: z(t)** - enables Stewardship of a Data Product Supply Network of CATs represented as a Directed Acyclic Graph of Data Product Supply
       - A GreyBox Model for as a feature parameterized Tensor Field with process variable (PV) as label
