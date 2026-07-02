@@ -167,4 +167,3 @@ Collaborators can participate in data provenance supported product development b
         - **Action Plane: x(t)** - enables the Science & Engineering of Data Transformation as Computational Processing, a.k.a. CATs
           - CAT Functions can be defined as LangGraph Call Tools executed by LangGraphs Tool Node
           - CAT Factory produces CAT Executors integrated with LangGraphs Tool Executor.
-- **Status:** This experiment implements **Action/Control-plane orchestration patterns only** (multi-agent graph, routers, `ToolNode`). **CAR**, **CAT Order** composition, BOM governance, and cadCAD policy nodes are **not yet integrated**. `[cats_demo.py](../cats_demo.py)` remains the demo of the mesh as built today; `[car_demo.py](../car_demo.py)` is an early LangGraph shell toward the June 2024 MAC/CAR vision.
