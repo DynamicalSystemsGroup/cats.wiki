@@ -169,7 +169,7 @@ Collaborators can participate in data provenance supported product development b
 
 ### Week 26 (7/6 - 7/10):
 
-# CATs + civic-ai-tools + civic-claim-provenance (CCP) — Value, Comparative Analysis, and Integration Plan
+# Value, Comparative Analysis, and Integration Plan of CATs + civic-ai-tools + civic-claim-provenance (CCP)
 
 **Primary repos referenced:**
 - [CATs (`DynamicalSystemsGroup/cats`, `dev` branch)](https://github.com/DynamicalSystemsGroup/cats/tree/dev)
